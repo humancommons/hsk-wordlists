@@ -63,7 +63,7 @@ php tools/slice_bands.php        # regenerate per-band CSV/JSON files from hsk-2
 
 ## Where this comes from
 
-Built and maintained by the team behind **[hsklist.com](https://hsklist.com)** — the free site for
+Built and maintained by the team behind **[www.hsklist.com](https://www.hsklist.com)** — the free site for
 tracking exactly what the 2025 syllabus changed, level by level, word by word.
 
 If you'd rather not process raw lists, we also sell curated study packs built on the same data:
