@@ -4,7 +4,7 @@ title: "HSK 3.0 Word Lists (open dataset)"
 type: dataset
 authors:
   - name: "hsklist.com maintainers"
-repository-code: "<REPO_URL_PLACEHOLDER>"
+repository-code: "https://github.com/humancommons/hsk-wordlists"
 license: CC-BY-SA-4.0
 version: "2025-syllabus.1"
 date-released: "2026-12-29"
