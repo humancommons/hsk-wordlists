@@ -1,0 +1,5002 @@
+[
+    {
+        "no": 501,
+        "word": "阿姨",
+        "traditional": "阿姨",
+        "pinyin": "āyí",
+        "pinyin_numeric": "a1yi2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "maternal aunt; step-mother; childcare worker; nursemaid; woman of similar age to one's parents (term of address used by child)"
+    },
+    {
+        "no": 502,
+        "word": "矮",
+        "traditional": "矮",
+        "pinyin": "ǎi",
+        "pinyin_numeric": "ai3",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "low; short (in length)"
+    },
+    {
+        "no": 503,
+        "word": "爱人",
+        "traditional": "愛人",
+        "pinyin": "àiren",
+        "pinyin_numeric": "ai4ren",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "spouse (PRC); lover (non-PRC)"
+    },
+    {
+        "no": 504,
+        "word": "安静",
+        "traditional": "安靜",
+        "pinyin": "ānjìng",
+        "pinyin_numeric": "an1jing4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "quiet; peaceful; calm"
+    },
+    {
+        "no": 505,
+        "word": "安全",
+        "traditional": "安全",
+        "pinyin": "ānquán",
+        "pinyin_numeric": "an1quan2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "safe; secure; safety; security"
+    },
+    {
+        "no": 506,
+        "word": "把",
+        "traditional": "把",
+        "pinyin": "bǎ",
+        "pinyin_numeric": "ba3",
+        "pos": "q,p",
+        "band": "HSK3",
+        "meaning_en": "to hold; to grasp; to hold a baby in position to help it urinate or defecate; handlebar; classifier: handful, bundle, bunch; classifier for things with handles; (used to put the object before the verb: 把 + {noun} + {verb})"
+    },
+    {
+        "no": 507,
+        "word": "班级",
+        "traditional": "班級",
+        "pinyin": "bānjí",
+        "pinyin_numeric": "ban1ji2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "class (group of students); grade (in school)"
+    },
+    {
+        "no": 508,
+        "word": "搬",
+        "traditional": "搬",
+        "pinyin": "bān",
+        "pinyin_numeric": "ban1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to move (i.e. relocate oneself); to move (sth relatively heavy or bulky); to shift; to copy indiscriminately"
+    },
+    {
+        "no": 509,
+        "word": "搬家",
+        "traditional": "搬家",
+        "pinyin": "bānjiā",
+        "pinyin_numeric": "ban1jia1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to move house; to relocate; to remove (sth)"
+    },
+    {
+        "no": 510,
+        "word": "办",
+        "traditional": "辦",
+        "pinyin": "bàn",
+        "pinyin_numeric": "ban4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to do; to manage; to handle; to go about; to run; to set up; to deal with"
+    },
+    {
+        "no": 511,
+        "word": "办法",
+        "traditional": "辦法",
+        "pinyin": "bànfǎ",
+        "pinyin_numeric": "ban4fa3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "means; method; way (of doing sth)"
+    },
+    {
+        "no": 512,
+        "word": "办公室",
+        "traditional": "辦公室",
+        "pinyin": "bàngōngshì",
+        "pinyin_numeric": "ban4gong1shi4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "office; business premises; bureau"
+    },
+    {
+        "no": 513,
+        "word": "半天",
+        "traditional": "半天",
+        "pinyin": "bàntiān",
+        "pinyin_numeric": "ban4tian1",
+        "pos": "mq",
+        "band": "HSK3",
+        "meaning_en": "half of the day; a long time; quite a while; midair"
+    },
+    {
+        "no": 514,
+        "word": "帮助",
+        "traditional": "幫助",
+        "pinyin": "bāngzhù",
+        "pinyin_numeric": "bang1zhu4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "assistance; aid; to help; to assist"
+    },
+    {
+        "no": 515,
+        "word": "饱",
+        "traditional": "飽",
+        "pinyin": "bǎo",
+        "pinyin_numeric": "bao3",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "to eat till full; satisfied"
+    },
+    {
+        "no": 516,
+        "word": "报纸",
+        "traditional": "報紙",
+        "pinyin": "bàozhǐ",
+        "pinyin_numeric": "bao4zhi3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "newspaper; newsprint"
+    },
+    {
+        "no": 517,
+        "word": "北",
+        "traditional": "北",
+        "pinyin": "běi",
+        "pinyin_numeric": "bei3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "north; (classical) to be defeated"
+    },
+    {
+        "no": 518,
+        "word": "北方",
+        "traditional": "北方",
+        "pinyin": "běifāng",
+        "pinyin_numeric": "bei3fang1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "north; the northern part a country; China north of the Yellow River"
+    },
+    {
+        "no": 519,
+        "word": "被",
+        "traditional": "被",
+        "pinyin": "bèi",
+        "pinyin_numeric": "bei4",
+        "pos": "p",
+        "band": "HSK3",
+        "meaning_en": "quilt; to cover (with); (literary) to suffer (a misfortune); used to indicate passive voice (placed before the doer of the action like \"by\" in English passive-voice sentences, or, if the doer is not mentioned, before the verb); (since c. 2009) (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes (as in 被旅游 to \"go on a trip\", for example)"
+    },
+    {
+        "no": 520,
+        "word": "比较",
+        "traditional": "比較",
+        "pinyin": "bǐjiào",
+        "pinyin_numeric": "bi3jiao4",
+        "pos": "v,d,p",
+        "band": "HSK3",
+        "meaning_en": "to compare; to contrast; comparatively; relatively; quite; comparison"
+    },
+    {
+        "no": 521,
+        "word": "比如",
+        "traditional": "比如",
+        "pinyin": "bǐrú",
+        "pinyin_numeric": "bi3ru2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "for example; for instance; such as"
+    },
+    {
+        "no": 522,
+        "word": "比赛",
+        "traditional": "比賽",
+        "pinyin": "bǐsài",
+        "pinyin_numeric": "bi3sai4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "competition (sports etc); match; to compete"
+    },
+    {
+        "no": 523,
+        "word": "笔记",
+        "traditional": "筆記",
+        "pinyin": "bǐjì",
+        "pinyin_numeric": "bi3ji4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "to take down (in writing); notes; a type of literature consisting mainly of short sketches"
+    },
+    {
+        "no": 524,
+        "word": "笔记本",
+        "traditional": "筆記本",
+        "pinyin": "bǐjìběn",
+        "pinyin_numeric": "bi3ji4ben3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "notebook (stationery); notebook (computing)"
+    },
+    {
+        "no": 525,
+        "word": "必须",
+        "traditional": "必須",
+        "pinyin": "bìxū",
+        "pinyin_numeric": "bi4xu1",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "to have to; must; compulsory; necessarily"
+    },
+    {
+        "no": 526,
+        "word": "变",
+        "traditional": "變",
+        "pinyin": "biàn",
+        "pinyin_numeric": "bian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to change; to become different; to transform; to vary; rebellion"
+    },
+    {
+        "no": 527,
+        "word": "变成",
+        "traditional": "變成",
+        "pinyin": "biànchéng",
+        "pinyin_numeric": "bian4cheng2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to change into; to turn into; to become"
+    },
+    {
+        "no": 528,
+        "word": "变化",
+        "traditional": "變化",
+        "pinyin": "biànhuà",
+        "pinyin_numeric": "bian4hua4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "(intransitive) to change; to vary; change; variation"
+    },
+    {
+        "no": 529,
+        "word": "遍",
+        "traditional": "徧",
+        "pinyin": "biàn",
+        "pinyin_numeric": "bian4",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "variant of 遍"
+    },
+    {
+        "no": 530,
+        "word": "表演",
+        "traditional": "表演",
+        "pinyin": "biǎoyǎn",
+        "pinyin_numeric": "biao3yan3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "play; show; performance; exhibition; to perform; to act; to demonstrate"
+    },
+    {
+        "no": 531,
+        "word": "别的",
+        "traditional": "別的",
+        "pinyin": "biéde",
+        "pinyin_numeric": "bie2de",
+        "pos": "r",
+        "band": "HSK3",
+        "meaning_en": "else; other"
+    },
+    {
+        "no": 532,
+        "word": "别人",
+        "traditional": "別人",
+        "pinyin": "biérén",
+        "pinyin_numeric": "bie2ren2",
+        "pos": "r",
+        "band": "HSK3",
+        "meaning_en": "other people; others; other person"
+    },
+    {
+        "no": 533,
+        "word": "宾馆",
+        "traditional": "賓館",
+        "pinyin": "bīnguǎn",
+        "pinyin_numeric": "bin1guan3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "guesthouse; lodge; hotel"
+    },
+    {
+        "no": 534,
+        "word": "冰",
+        "traditional": "冰",
+        "pinyin": "bīng",
+        "pinyin_numeric": "bing1",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "ice; to chill sth; (of an object or substance) to feel cold; (of a person) cold; unfriendly; (slang) methamphetamine"
+    },
+    {
+        "no": 535,
+        "word": "冰激凌",
+        "traditional": "冰激凌",
+        "pinyin": "bīngjīlíng",
+        "pinyin_numeric": "bing1ji1ling2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "ice cream"
+    },
+    {
+        "no": 536,
+        "word": "冰箱",
+        "traditional": "冰箱",
+        "pinyin": "bīngxiāng",
+        "pinyin_numeric": "bing1xiang1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "icebox; freezer cabinet; refrigerator"
+    },
+    {
+        "no": 537,
+        "word": "病人",
+        "traditional": "病人",
+        "pinyin": "bìngrén",
+        "pinyin_numeric": "bing4ren2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sick person; patient; invalid"
+    },
+    {
+        "no": 538,
+        "word": "不但",
+        "traditional": "不但",
+        "pinyin": "búdàn",
+        "pinyin_numeric": "bu2dan4",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "not only (... but also ...)"
+    },
+    {
+        "no": 539,
+        "word": "不见",
+        "traditional": "不見",
+        "pinyin": "bújiàn",
+        "pinyin_numeric": "bu2jian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "not to see; not to meet; to have disappeared; to be missing"
+    },
+    {
+        "no": 540,
+        "word": "不久",
+        "traditional": "不久",
+        "pinyin": "bùjiǔ",
+        "pinyin_numeric": "bu4jiu3",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "not long (after); before too long; soon; soon after"
+    },
+    {
+        "no": 541,
+        "word": "不同",
+        "traditional": "不同",
+        "pinyin": "bù tóng",
+        "pinyin_numeric": "bu4tong2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "different; distinct; not the same; not alike"
+    },
+    {
+        "no": 542,
+        "word": "不行",
+        "traditional": "不行",
+        "pinyin": "bùxíng",
+        "pinyin_numeric": "bu4xing2",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "won't do; be out of the question; be no good; not work; not be capable"
+    },
+    {
+        "no": 543,
+        "word": "不用",
+        "traditional": "不用",
+        "pinyin": "búyòng",
+        "pinyin_numeric": "bu2yong4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "need not"
+    },
+    {
+        "no": 544,
+        "word": "才1",
+        "traditional": "才",
+        "pinyin": "cái",
+        "pinyin_numeric": "cai2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "ability; talent; sb of a certain type; a capable individual; then and only then; just now; (before an expression of quantity) only"
+    },
+    {
+        "no": 545,
+        "word": "菜单",
+        "traditional": "菜單",
+        "pinyin": "càidān",
+        "pinyin_numeric": "cai4dan1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "menu"
+    },
+    {
+        "no": 546,
+        "word": "参加",
+        "traditional": "參加",
+        "pinyin": "cānjiā",
+        "pinyin_numeric": "can1jia1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to participate; to take part; to join"
+    },
+    {
+        "no": 547,
+        "word": "草",
+        "traditional": "艸",
+        "pinyin": "cǎo",
+        "pinyin_numeric": "cao3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "variant of 草"
+    },
+    {
+        "no": 548,
+        "word": "草地",
+        "traditional": "草地",
+        "pinyin": "cǎodì",
+        "pinyin_numeric": "cao3di4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "lawn; meadow; sod; turf"
+    },
+    {
+        "no": 549,
+        "word": "层",
+        "traditional": "層",
+        "pinyin": "céng",
+        "pinyin_numeric": "ceng2",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "to pile on top of one another; layer; stratum; floor (of a building); story; (math.) sheaf; classifier for layers"
+    },
+    {
+        "no": 550,
+        "word": "查",
+        "traditional": "查",
+        "pinyin": "chá",
+        "pinyin_numeric": "cha2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "surname Zha"
+    },
+    {
+        "no": 551,
+        "word": "差",
+        "traditional": "差",
+        "pinyin": "chà",
+        "pinyin_numeric": "cha4",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "difference; discrepancy; (math.) difference (amount remaining after a subtraction); (literary) a little; somewhat; slightly"
+    },
+    {
+        "no": 552,
+        "word": "差不多",
+        "traditional": "差不多",
+        "pinyin": "chàbuduō",
+        "pinyin_numeric": "cha4buduo1",
+        "pos": "a,d",
+        "band": "HSK3",
+        "meaning_en": "almost; nearly; more or less; about the same; good enough; not bad"
+    },
+    {
+        "no": 553,
+        "word": "尝",
+        "traditional": "嘗",
+        "pinyin": "cháng",
+        "pinyin_numeric": "chang2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to taste; to try (food); to experience; (literary) ever; once"
+    },
+    {
+        "no": 554,
+        "word": "常",
+        "traditional": "常",
+        "pinyin": "cháng",
+        "pinyin_numeric": "chang2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "surname Chang"
+    },
+    {
+        "no": 555,
+        "word": "常常",
+        "traditional": "常常",
+        "pinyin": "chángcháng",
+        "pinyin_numeric": "chang2chang2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "frequently; often"
+    },
+    {
+        "no": 556,
+        "word": "常见",
+        "traditional": "常見",
+        "pinyin": "cháng jiàn",
+        "pinyin_numeric": "chang2jian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "commonly seen; common; to see sth frequently"
+    },
+    {
+        "no": 557,
+        "word": "常用",
+        "traditional": "常用",
+        "pinyin": "cháng yòng",
+        "pinyin_numeric": "chang2yong4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "in common usage"
+    },
+    {
+        "no": 558,
+        "word": "衬衫",
+        "traditional": "襯衫",
+        "pinyin": "chènshān",
+        "pinyin_numeric": "chen4shan1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "shirt; blouse"
+    },
+    {
+        "no": 559,
+        "word": "成绩",
+        "traditional": "成績",
+        "pinyin": "chéngjì",
+        "pinyin_numeric": "cheng2ji4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "achievement; performance records; grades"
+    },
+    {
+        "no": 560,
+        "word": "城市",
+        "traditional": "城市",
+        "pinyin": "chéngshì",
+        "pinyin_numeric": "cheng2shi4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "city; town"
+    },
+    {
+        "no": 561,
+        "word": "迟到",
+        "traditional": "遲到",
+        "pinyin": "chídào",
+        "pinyin_numeric": "chi2dao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to arrive late"
+    },
+    {
+        "no": 562,
+        "word": "出发",
+        "traditional": "出發",
+        "pinyin": "chūfā",
+        "pinyin_numeric": "chu1fa1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to set off; to start (on a journey)"
+    },
+    {
+        "no": 563,
+        "word": "出生",
+        "traditional": "出生",
+        "pinyin": "chūshēng",
+        "pinyin_numeric": "chu1sheng1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to be born"
+    },
+    {
+        "no": 564,
+        "word": "出院",
+        "traditional": "出院",
+        "pinyin": "chūyuàn",
+        "pinyin_numeric": "chu1yuan4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to leave hospital; to be discharged from hospital"
+    },
+    {
+        "no": 565,
+        "word": "初中",
+        "traditional": "初中",
+        "pinyin": "chūzhōng",
+        "pinyin_numeric": "chu1zhong1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "junior high school (abbr. for 初级中学)"
+    },
+    {
+        "no": 566,
+        "word": "除了",
+        "traditional": "除了",
+        "pinyin": "chúle",
+        "pinyin_numeric": "chu2le",
+        "pos": "p",
+        "band": "HSK3",
+        "meaning_en": "besides; apart from (... also...); in addition to; except (for)"
+    },
+    {
+        "no": 567,
+        "word": "船",
+        "traditional": "舩",
+        "pinyin": "chuán",
+        "pinyin_numeric": "chuan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "variant of 船"
+    },
+    {
+        "no": 568,
+        "word": "春天",
+        "traditional": "春天",
+        "pinyin": "chūntiān",
+        "pinyin_numeric": "chun1tian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "spring (season)"
+    },
+    {
+        "no": 569,
+        "word": "词典",
+        "traditional": "詞典",
+        "pinyin": "cídiǎn",
+        "pinyin_numeric": "ci2dian3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "dictionary; also written 辞典"
+    },
+    {
+        "no": 570,
+        "word": "聪明",
+        "traditional": "聰明",
+        "pinyin": "cōngmíng",
+        "pinyin_numeric": "cong1ming2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "intelligent; clever; bright; smart; acute (of sight and hearing)"
+    },
+    {
+        "no": 571,
+        "word": "打扫",
+        "traditional": "打掃",
+        "pinyin": "dǎsǎo",
+        "pinyin_numeric": "da3sao3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to clean; to sweep"
+    },
+    {
+        "no": 572,
+        "word": "打算",
+        "traditional": "打算",
+        "pinyin": "dǎsuàn",
+        "pinyin_numeric": "da3suan4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to plan; to intend; to calculate; plan; intention; calculation"
+    },
+    {
+        "no": 573,
+        "word": "大概",
+        "traditional": "大概",
+        "pinyin": "dàgài",
+        "pinyin_numeric": "da4gai4",
+        "pos": "n,a,d",
+        "band": "HSK3",
+        "meaning_en": "roughly; probably; rough; approximate; about; general idea"
+    },
+    {
+        "no": 574,
+        "word": "大人",
+        "traditional": "大人",
+        "pinyin": "dàren",
+        "pinyin_numeric": "da4ren",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "adult; grownup; title of respect toward superiors"
+    },
+    {
+        "no": 575,
+        "word": "大小",
+        "traditional": "大小",
+        "pinyin": "dàxiǎo",
+        "pinyin_numeric": "da4xiao3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "dimension; magnitude; size; measurement; large and small; at any rate; adults and children; consideration of seniority"
+    },
+    {
+        "no": 576,
+        "word": "大熊猫",
+        "traditional": "大熊貓",
+        "pinyin": "dàxióngmāo",
+        "pinyin_numeric": "da4xiong2mao1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "giant panda (Ailuropoda melanoleuca)"
+    },
+    {
+        "no": 577,
+        "word": "大衣",
+        "traditional": "大衣",
+        "pinyin": "dàyī",
+        "pinyin_numeric": "da4yi1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "overcoat; topcoat; cloak"
+    },
+    {
+        "no": 578,
+        "word": "带",
+        "traditional": "帶",
+        "pinyin": "dài",
+        "pinyin_numeric": "dai4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "band; belt; girdle; ribbon; tire; area; zone; region; to wear; to carry; to take along; to bear (i.e. to have); to lead; to bring; to look after; to raise"
+    },
+    {
+        "no": 579,
+        "word": "担心",
+        "traditional": "擔心",
+        "pinyin": "dānxīn",
+        "pinyin_numeric": "dan1xin1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "anxious; worried; uneasy; to worry; to be anxious"
+    },
+    {
+        "no": 580,
+        "word": "蛋糕",
+        "traditional": "蛋糕",
+        "pinyin": "dàngāo",
+        "pinyin_numeric": "dan4gao1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "cake"
+    },
+    {
+        "no": 581,
+        "word": "当然",
+        "traditional": "當然",
+        "pinyin": "dāngrán",
+        "pinyin_numeric": "dang1ran2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "only natural; as it should be; certainly; of course; without doubt"
+    },
+    {
+        "no": 582,
+        "word": "到处",
+        "traditional": "到處",
+        "pinyin": "dàochù",
+        "pinyin_numeric": "dao4chu4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "everywhere"
+    },
+    {
+        "no": 583,
+        "word": "得",
+        "traditional": "得",
+        "pinyin": "dé",
+        "pinyin_numeric": "de2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to obtain; to get; to gain; to catch (a disease); proper; suitable; proud; contented; to allow; to permit; ready; finished"
+    },
+    {
+        "no": 584,
+        "word": "得到",
+        "traditional": "得到",
+        "pinyin": "dédào",
+        "pinyin_numeric": "de2dao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to get; to obtain; to receive"
+    },
+    {
+        "no": 585,
+        "word": "得分",
+        "traditional": "得分",
+        "pinyin": "défēn",
+        "pinyin_numeric": "de2fen1",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to score"
+    },
+    {
+        "no": 586,
+        "word": "的话",
+        "traditional": "的話",
+        "pinyin": "dehuà",
+        "pinyin_numeric": "dehua4",
+        "pos": "u",
+        "band": "HSK3",
+        "meaning_en": "if (coming after a conditional clause)"
+    },
+    {
+        "no": 587,
+        "word": "得",
+        "traditional": "得",
+        "pinyin": "děi",
+        "pinyin_numeric": "dei3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to obtain; to get; to gain; to catch (a disease); proper; suitable; proud; contented; to allow; to permit; ready; finished"
+    },
+    {
+        "no": 588,
+        "word": "灯",
+        "traditional": "燈",
+        "pinyin": "dēng",
+        "pinyin_numeric": "deng1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "lamp; light; lantern"
+    },
+    {
+        "no": 589,
+        "word": "地",
+        "traditional": "地",
+        "pinyin": "dì",
+        "pinyin_numeric": "di4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "-ly; structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct"
+    },
+    {
+        "no": 590,
+        "word": "地点",
+        "traditional": "地點",
+        "pinyin": "dìdiǎn",
+        "pinyin_numeric": "di4dian3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "place; site; location; venue"
+    },
+    {
+        "no": 591,
+        "word": "地方",
+        "traditional": "地方",
+        "pinyin": "dìfang",
+        "pinyin_numeric": "di4fang",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "region; regional (away from the central administration); local"
+    },
+    {
+        "no": 592,
+        "word": "地图",
+        "traditional": "地圖",
+        "pinyin": "dìtú",
+        "pinyin_numeric": "di4tu2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "map"
+    },
+    {
+        "no": 593,
+        "word": "电",
+        "traditional": "電",
+        "pinyin": "diàn",
+        "pinyin_numeric": "dian4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "lightning; electricity; electric (bound form); to get (or give) an electric shock; phone call or telegram etc; to send via telephone or telegram etc"
+    },
+    {
+        "no": 594,
+        "word": "电梯",
+        "traditional": "電梯",
+        "pinyin": "diàntī",
+        "pinyin_numeric": "dian4ti1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "elevator; escalator"
+    },
+    {
+        "no": 595,
+        "word": "电子书",
+        "traditional": "電子書",
+        "pinyin": "diànzǐshū",
+        "pinyin_numeric": "dian4zi3shu1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "electronic book; e-book; e-book reader"
+    },
+    {
+        "no": 596,
+        "word": "丢",
+        "traditional": "丟",
+        "pinyin": "diū",
+        "pinyin_numeric": "diu1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to lose; to put aside; to throw"
+    },
+    {
+        "no": 597,
+        "word": "东",
+        "traditional": "東",
+        "pinyin": "dōng",
+        "pinyin_numeric": "dong1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Dong"
+    },
+    {
+        "no": 598,
+        "word": "东北",
+        "traditional": "東北",
+        "pinyin": "dōngběi",
+        "pinyin_numeric": "dong1bei3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "Northeast China; Manchuria"
+    },
+    {
+        "no": 599,
+        "word": "东方",
+        "traditional": "東方",
+        "pinyin": "dōngfāng",
+        "pinyin_numeric": "dong1fang1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the East; the Orient; two-character surname Dongfang"
+    },
+    {
+        "no": 600,
+        "word": "东南",
+        "traditional": "東南",
+        "pinyin": "dōngnán",
+        "pinyin_numeric": "dong1nan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "southeast"
+    },
+    {
+        "no": 601,
+        "word": "冬天",
+        "traditional": "冬天",
+        "pinyin": "dōngtiān",
+        "pinyin_numeric": "dong1tian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "winter"
+    },
+    {
+        "no": 602,
+        "word": "懂得",
+        "traditional": "懂得",
+        "pinyin": "dǒngde",
+        "pinyin_numeric": "dong3de",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to understand; to know; to comprehend"
+    },
+    {
+        "no": 603,
+        "word": "动物",
+        "traditional": "動物",
+        "pinyin": "dòngwù",
+        "pinyin_numeric": "dong4wu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "animal"
+    },
+    {
+        "no": 604,
+        "word": "动物园",
+        "traditional": "動物園",
+        "pinyin": "dòngwùyuán",
+        "pinyin_numeric": "dong4wu4yuan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "zoo"
+    },
+    {
+        "no": 605,
+        "word": "短",
+        "traditional": "短",
+        "pinyin": "duǎn",
+        "pinyin_numeric": "duan3",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "short; brief; to lack; weak point; fault"
+    },
+    {
+        "no": 606,
+        "word": "短裤",
+        "traditional": "短褲",
+        "pinyin": "duǎnkù",
+        "pinyin_numeric": "duan3ku4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "short pants; shorts"
+    },
+    {
+        "no": 607,
+        "word": "段",
+        "traditional": "段",
+        "pinyin": "duàn",
+        "pinyin_numeric": "duan4",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "surname Duan"
+    },
+    {
+        "no": 608,
+        "word": "锻炼",
+        "traditional": "鍛鍊",
+        "pinyin": "duànliàn",
+        "pinyin_numeric": "duan4lian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to toughen; to temper; to engage in physical exercise; to work out; (fig.) to develop one's skills; to train oneself"
+    },
+    {
+        "no": 609,
+        "word": "对话",
+        "traditional": "對話",
+        "pinyin": "duìhuà",
+        "pinyin_numeric": "dui4hua4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to talk (with sb); dialogue; conversation"
+    },
+    {
+        "no": 610,
+        "word": "饿",
+        "traditional": "餓",
+        "pinyin": "è",
+        "pinyin_numeric": "e4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "to be hungry; hungry; to starve (sb)"
+    },
+    {
+        "no": 611,
+        "word": "而且",
+        "traditional": "而且",
+        "pinyin": "érqiě",
+        "pinyin_numeric": "er2qie3",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "(not only ...) but also; moreover; in addition; furthermore"
+    },
+    {
+        "no": 612,
+        "word": "耳朵",
+        "traditional": "耳朵",
+        "pinyin": "ěrduo",
+        "pinyin_numeric": "er3duo",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "ear; handle (on a cup)"
+    },
+    {
+        "no": 613,
+        "word": "耳机",
+        "traditional": "耳機",
+        "pinyin": "ěrjī",
+        "pinyin_numeric": "er3ji1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "headphones; earphones; telephone receiver"
+    },
+    {
+        "no": 614,
+        "word": "发",
+        "traditional": "發",
+        "pinyin": "fā",
+        "pinyin_numeric": "fa1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to send out; to show (one's feeling); to issue; to develop; to make a bundle of money; classifier for gunshots (rounds)"
+    },
+    {
+        "no": 615,
+        "word": "发烧",
+        "traditional": "發燒",
+        "pinyin": "fāshāo",
+        "pinyin_numeric": "fa1shao1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to have a high temperature (from illness); to have a fever"
+    },
+    {
+        "no": 616,
+        "word": "发生",
+        "traditional": "發生",
+        "pinyin": "fāshēng",
+        "pinyin_numeric": "fa1sheng1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to happen; to occur; to take place; to break out"
+    },
+    {
+        "no": 617,
+        "word": "发现",
+        "traditional": "發現",
+        "pinyin": "fāxiàn",
+        "pinyin_numeric": "fa1xian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to notice; to become aware of; to discover; to find; to detect; a discovery"
+    },
+    {
+        "no": 618,
+        "word": "发展",
+        "traditional": "發展",
+        "pinyin": "fāzhǎn",
+        "pinyin_numeric": "fa1zhan3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "development; growth; to develop; to grow; to expand"
+    },
+    {
+        "no": 619,
+        "word": "方便",
+        "traditional": "方便",
+        "pinyin": "fāngbiàn",
+        "pinyin_numeric": "fang1bian4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "convenient; suitable; to facilitate; to make things easy; having money to spare; (euphemism) to relieve oneself"
+    },
+    {
+        "no": 620,
+        "word": "方便面",
+        "traditional": "方便麵",
+        "pinyin": "fāngbiànmiàn",
+        "pinyin_numeric": "fang1bian4mian4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "instant noodles"
+    },
+    {
+        "no": 621,
+        "word": "方法",
+        "traditional": "方法",
+        "pinyin": "fāngfǎ",
+        "pinyin_numeric": "fang1fa3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "method; way; means"
+    },
+    {
+        "no": 622,
+        "word": "方向",
+        "traditional": "方向",
+        "pinyin": "fāngxiàng",
+        "pinyin_numeric": "fang1xiang4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "direction; orientation"
+    },
+    {
+        "no": 623,
+        "word": "房子",
+        "traditional": "房子",
+        "pinyin": "fángzi",
+        "pinyin_numeric": "fang2zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "house; building (single- or two-story); apartment; room"
+    },
+    {
+        "no": 624,
+        "word": "放",
+        "traditional": "放",
+        "pinyin": "fàng",
+        "pinyin_numeric": "fang4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to put; to place; to release; to free; to let go; to let out; to set off (fireworks)"
+    },
+    {
+        "no": 625,
+        "word": "放假",
+        "traditional": "放假",
+        "pinyin": "fàngjià",
+        "pinyin_numeric": "fang4jia4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to have a holiday or vacation"
+    },
+    {
+        "no": 626,
+        "word": "放心",
+        "traditional": "放心",
+        "pinyin": "fàngxīn",
+        "pinyin_numeric": "fang4xin1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to feel relieved; to feel reassured; to be at ease"
+    },
+    {
+        "no": 627,
+        "word": "放学",
+        "traditional": "放學",
+        "pinyin": "fàngxué",
+        "pinyin_numeric": "fang4xue2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to dismiss students at the end of the school day"
+    },
+    {
+        "no": 628,
+        "word": "分开",
+        "traditional": "分開",
+        "pinyin": "fēnkāi",
+        "pinyin_numeric": "fen1kai1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to separate; to part"
+    },
+    {
+        "no": 629,
+        "word": "风",
+        "traditional": "風",
+        "pinyin": "fēng",
+        "pinyin_numeric": "feng1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "wind; news; style; custom; manner"
+    },
+    {
+        "no": 630,
+        "word": "封",
+        "traditional": "封",
+        "pinyin": "fēng",
+        "pinyin_numeric": "feng1",
+        "pos": "v,q",
+        "band": "HSK3",
+        "meaning_en": "surname Feng"
+    },
+    {
+        "no": 631,
+        "word": "夫妻",
+        "traditional": "夫妻",
+        "pinyin": "fūqī",
+        "pinyin_numeric": "fu1qi1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "husband and wife; married couple"
+    },
+    {
+        "no": 632,
+        "word": "服务",
+        "traditional": "服務",
+        "pinyin": "fúwù",
+        "pinyin_numeric": "fu2wu4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to serve; service"
+    },
+    {
+        "no": 633,
+        "word": "附近",
+        "traditional": "附近",
+        "pinyin": "fùjìn",
+        "pinyin_numeric": "fu4jin4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "nearby; neighboring; (in the) vicinity (of); neighborhood"
+    },
+    {
+        "no": 634,
+        "word": "复习",
+        "traditional": "復習",
+        "pinyin": "fùxí",
+        "pinyin_numeric": "fu4xi2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to review; revision"
+    },
+    {
+        "no": 635,
+        "word": "该1",
+        "traditional": "該",
+        "pinyin": "gāi",
+        "pinyin_numeric": "gai1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "should; ought to; probably; must be; to deserve; to owe; to be sb's turn to do sth; that; the above-mentioned"
+    },
+    {
+        "no": 636,
+        "word": "干净",
+        "traditional": "乾淨",
+        "pinyin": "gānjìng",
+        "pinyin_numeric": "gan1jing4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "clean; neat"
+    },
+    {
+        "no": 637,
+        "word": "感到",
+        "traditional": "感到",
+        "pinyin": "gǎndào",
+        "pinyin_numeric": "gan3dao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to feel; to sense; to perceive"
+    },
+    {
+        "no": 638,
+        "word": "感冒",
+        "traditional": "感冒",
+        "pinyin": "gǎnmào",
+        "pinyin_numeric": "gan3mao4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to catch cold; (common) cold; (coll.) to be interested in (often used in the negative); (Tw) to detest; can't stand"
+    },
+    {
+        "no": 639,
+        "word": "感兴趣",
+        "traditional": "感興趣",
+        "pinyin": "gǎn xìngqù",
+        "pinyin_numeric": "gan3xing4qu4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to be interested"
+    },
+    {
+        "no": 640,
+        "word": "干",
+        "traditional": "幹",
+        "pinyin": "gàn",
+        "pinyin_numeric": "gan4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "old variant of 干"
+    },
+    {
+        "no": 641,
+        "word": "刚",
+        "traditional": "剛",
+        "pinyin": "gāng",
+        "pinyin_numeric": "gang1",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "hard; firm; strong; just; barely; exactly"
+    },
+    {
+        "no": 642,
+        "word": "刚才",
+        "traditional": "剛才",
+        "pinyin": "gāngcái",
+        "pinyin_numeric": "gang1cai2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "just now; a moment ago"
+    },
+    {
+        "no": 643,
+        "word": "刚刚",
+        "traditional": "剛剛",
+        "pinyin": "gānggāng",
+        "pinyin_numeric": "gang1gang1",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "just recently; just a moment ago"
+    },
+    {
+        "no": 644,
+        "word": "高铁",
+        "traditional": "高鐵",
+        "pinyin": "gāotiě",
+        "pinyin_numeric": "gao1tie3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "high speed rail"
+    },
+    {
+        "no": 645,
+        "word": "根据",
+        "traditional": "根據",
+        "pinyin": "gēnjù",
+        "pinyin_numeric": "gen1ju4",
+        "pos": "v,n,p",
+        "band": "HSK3",
+        "meaning_en": "according to; based on; basis; foundation"
+    },
+    {
+        "no": 646,
+        "word": "更",
+        "traditional": "更",
+        "pinyin": "gèng",
+        "pinyin_numeric": "geng4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "to change or replace; to experience; one of the five two-hour periods into which the night was formerly divided; watch (e.g. of a sentry or guard)"
+    },
+    {
+        "no": 647,
+        "word": "工作日",
+        "traditional": "工作日",
+        "pinyin": "gōngzuòrì",
+        "pinyin_numeric": "gong1zuo4ri4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "workday; working day; weekday"
+    },
+    {
+        "no": 648,
+        "word": "公斤",
+        "traditional": "公斤",
+        "pinyin": "gōngjīn",
+        "pinyin_numeric": "gong1jin1",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "kilogram (kg)"
+    },
+    {
+        "no": 649,
+        "word": "公园",
+        "traditional": "公園",
+        "pinyin": "gōngyuán",
+        "pinyin_numeric": "gong1yuan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "park (for public recreation)"
+    },
+    {
+        "no": 650,
+        "word": "故事",
+        "traditional": "故事",
+        "pinyin": "gùshi",
+        "pinyin_numeric": "gu4shi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "old practice"
+    },
+    {
+        "no": 651,
+        "word": "刮",
+        "traditional": "刮",
+        "pinyin": "guā",
+        "pinyin_numeric": "gua1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to scrape; to blow; to shave; to plunder; to extort"
+    },
+    {
+        "no": 652,
+        "word": "关",
+        "traditional": "關",
+        "pinyin": "guān",
+        "pinyin_numeric": "guan1",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "surname Guan"
+    },
+    {
+        "no": 653,
+        "word": "关机",
+        "traditional": "關機",
+        "pinyin": "guānjī",
+        "pinyin_numeric": "guan1ji1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to turn off (a machine or device); to finish shooting a film"
+    },
+    {
+        "no": 654,
+        "word": "关系",
+        "traditional": "關係",
+        "pinyin": "guānxì",
+        "pinyin_numeric": "guan1xi4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "relation; relationship; to concern; to affect; to have to do with; guanxi"
+    },
+    {
+        "no": 655,
+        "word": "关心",
+        "traditional": "關心",
+        "pinyin": "guānxīn",
+        "pinyin_numeric": "guan1xin1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to be concerned about; to care about"
+    },
+    {
+        "no": 656,
+        "word": "关于",
+        "traditional": "關於",
+        "pinyin": "guānyú",
+        "pinyin_numeric": "guan1yu2",
+        "pos": "p",
+        "band": "HSK3",
+        "meaning_en": "pertaining to; concerning; with regard to; about; a matter of"
+    },
+    {
+        "no": 657,
+        "word": "关注",
+        "traditional": "關注",
+        "pinyin": "guānzhù",
+        "pinyin_numeric": "guan1zhu4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to pay attention to; to follow sth closely; to follow (on social media); concern; interest; attention"
+    },
+    {
+        "no": 658,
+        "word": "国家",
+        "traditional": "國家",
+        "pinyin": "guójiā",
+        "pinyin_numeric": "guo2jia1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "country; nation; state"
+    },
+    {
+        "no": 659,
+        "word": "过节",
+        "traditional": "過節",
+        "pinyin": "guòjié",
+        "pinyin_numeric": "guo4jie2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to celebrate a festival; after the celebrations (i.e. once the festival is over)"
+    },
+    {
+        "no": 660,
+        "word": "过去2",
+        "traditional": "過去",
+        "pinyin": "guòqù",
+        "pinyin_numeric": "guo4qu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "(in the) past; former; previous; to go over; to pass by"
+    },
+    {
+        "no": 661,
+        "word": "海",
+        "traditional": "海",
+        "pinyin": "hǎi",
+        "pinyin_numeric": "hai3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Hai"
+    },
+    {
+        "no": 662,
+        "word": "害怕",
+        "traditional": "害怕",
+        "pinyin": "hàipà",
+        "pinyin_numeric": "hai4pa4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to be afraid; to be scared"
+    },
+    {
+        "no": 663,
+        "word": "好多",
+        "traditional": "好多",
+        "pinyin": "hǎoduō",
+        "pinyin_numeric": "hao3duo1",
+        "pos": "m",
+        "band": "HSK3",
+        "meaning_en": "many; quite a lot; much better"
+    },
+    {
+        "no": 664,
+        "word": "好久",
+        "traditional": "好久",
+        "pinyin": "hǎojiǔ",
+        "pinyin_numeric": "hao3jiu3",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "quite a while"
+    },
+    {
+        "no": 665,
+        "word": "好像",
+        "traditional": "好像",
+        "pinyin": "hǎoxiàng",
+        "pinyin_numeric": "hao3xiang4",
+        "pos": "v,d",
+        "band": "HSK3",
+        "meaning_en": "as if; to seem like"
+    },
+    {
+        "no": 666,
+        "word": "号码",
+        "traditional": "號碼",
+        "pinyin": "hàomǎ",
+        "pinyin_numeric": "hao4ma3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "number"
+    },
+    {
+        "no": 667,
+        "word": "合适",
+        "traditional": "合適",
+        "pinyin": "héshì",
+        "pinyin_numeric": "he2shi4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "suitable; fitting; appropriate"
+    },
+    {
+        "no": 668,
+        "word": "河",
+        "traditional": "河",
+        "pinyin": "hé",
+        "pinyin_numeric": "he2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "river"
+    },
+    {
+        "no": 669,
+        "word": "黑板",
+        "traditional": "黑板",
+        "pinyin": "hēibǎn",
+        "pinyin_numeric": "hei1ban3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "blackboard"
+    },
+    {
+        "no": 670,
+        "word": "红绿灯",
+        "traditional": "紅綠燈",
+        "pinyin": "hóng-lǜdēng",
+        "pinyin_numeric": "hong2lv4deng1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "traffic light; traffic lights"
+    },
+    {
+        "no": 671,
+        "word": "后来",
+        "traditional": "後來",
+        "pinyin": "hòulái",
+        "pinyin_numeric": "hou4lai2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "afterwards; later; newly arrived"
+    },
+    {
+        "no": 672,
+        "word": "后年",
+        "traditional": "後年",
+        "pinyin": "hòunián",
+        "pinyin_numeric": "hou4nian2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the year after next"
+    },
+    {
+        "no": 673,
+        "word": "后天",
+        "traditional": "後天",
+        "pinyin": "hòutiān",
+        "pinyin_numeric": "hou4tian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the day after tomorrow; life after birth (the period in which one develops through experiences, contrasted with 天); acquired (not innate or congenital); a posteriori"
+    },
+    {
+        "no": 674,
+        "word": "护照",
+        "traditional": "護照",
+        "pinyin": "hùzhào",
+        "pinyin_numeric": "hu4zhao4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "passport"
+    },
+    {
+        "no": 675,
+        "word": "花园",
+        "traditional": "花園",
+        "pinyin": "huāyuán",
+        "pinyin_numeric": "hua1yuan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "garden"
+    },
+    {
+        "no": 676,
+        "word": "画家",
+        "traditional": "畫家",
+        "pinyin": "huàjiā",
+        "pinyin_numeric": "hua4jia1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "painter"
+    },
+    {
+        "no": 677,
+        "word": "欢迎",
+        "traditional": "歡迎",
+        "pinyin": "huānyíng",
+        "pinyin_numeric": "huan1ying2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to welcome; welcome"
+    },
+    {
+        "no": 678,
+        "word": "还",
+        "traditional": "還",
+        "pinyin": "huán",
+        "pinyin_numeric": "huan2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "surname Huan"
+    },
+    {
+        "no": 679,
+        "word": "环境",
+        "traditional": "環境",
+        "pinyin": "huánjìng",
+        "pinyin_numeric": "huan2jing4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "environment; circumstances; surroundings; ambient"
+    },
+    {
+        "no": 680,
+        "word": "换",
+        "traditional": "換",
+        "pinyin": "huàn",
+        "pinyin_numeric": "huan4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to exchange; to change (clothes etc); to substitute; to switch; to convert (currency)"
+    },
+    {
+        "no": 681,
+        "word": "黄色",
+        "traditional": "黃色",
+        "pinyin": "huángsè",
+        "pinyin_numeric": "huang2se4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "yellow (color); pornographic"
+    },
+    {
+        "no": 682,
+        "word": "回答",
+        "traditional": "回答",
+        "pinyin": "huídá",
+        "pinyin_numeric": "hui2da2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to reply; to answer; reply; answer"
+    },
+    {
+        "no": 683,
+        "word": "会2",
+        "traditional": "會",
+        "pinyin": "huì",
+        "pinyin_numeric": "hui4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "can; to have the skill; to know how to; to be likely to; to be sure to; to meet; to get together; meeting; gathering; (suffix) union; group; association; (bound form) a moment (Taiwan pr. [huǐ])"
+    },
+    {
+        "no": 684,
+        "word": "会议",
+        "traditional": "會議",
+        "pinyin": "huìyì",
+        "pinyin_numeric": "hui4yi4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "meeting; conference"
+    },
+    {
+        "no": 685,
+        "word": "或",
+        "traditional": "或",
+        "pinyin": "huò",
+        "pinyin_numeric": "huo4",
+        "pos": "d,c",
+        "band": "HSK3",
+        "meaning_en": "maybe; perhaps; might; possibly; or"
+    },
+    {
+        "no": 686,
+        "word": "或者",
+        "traditional": "或者",
+        "pinyin": "huòzhě",
+        "pinyin_numeric": "huo4zhe3",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "or; possibly; maybe; perhaps"
+    },
+    {
+        "no": 687,
+        "word": "几乎",
+        "traditional": "幾乎",
+        "pinyin": "jīhū",
+        "pinyin_numeric": "ji1hu1",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "almost; nearly; practically"
+    },
+    {
+        "no": 688,
+        "word": "机会",
+        "traditional": "機會",
+        "pinyin": "jīhuì",
+        "pinyin_numeric": "ji1hui4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "opportunity; chance; occasion"
+    },
+    {
+        "no": 689,
+        "word": "鸡",
+        "traditional": "雞",
+        "pinyin": "jī",
+        "pinyin_numeric": "ji1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "fowl; chicken; (slang) prostitute"
+    },
+    {
+        "no": 690,
+        "word": "极",
+        "traditional": "極",
+        "pinyin": "jí",
+        "pinyin_numeric": "ji2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "extremely; pole (geography, physics); utmost; top"
+    },
+    {
+        "no": 691,
+        "word": "急",
+        "traditional": "急",
+        "pinyin": "jí",
+        "pinyin_numeric": "ji2",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "urgent; pressing; rapid; hurried; worried; to make (sb) anxious"
+    },
+    {
+        "no": 692,
+        "word": "记",
+        "traditional": "記",
+        "pinyin": "jì",
+        "pinyin_numeric": "ji4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to record; to note; to memorize; to remember; mark; sign; classifier for blows, kicks, shots"
+    },
+    {
+        "no": 693,
+        "word": "季",
+        "traditional": "季",
+        "pinyin": "jì",
+        "pinyin_numeric": "ji4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Ji"
+    },
+    {
+        "no": 694,
+        "word": "季节",
+        "traditional": "季節",
+        "pinyin": "jìjié",
+        "pinyin_numeric": "ji4jie2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "time; season; period"
+    },
+    {
+        "no": 695,
+        "word": "加",
+        "traditional": "加",
+        "pinyin": "jiā",
+        "pinyin_numeric": "jia1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "Canada (abbr. for 大); surname Jia"
+    },
+    {
+        "no": 696,
+        "word": "假期",
+        "traditional": "假期",
+        "pinyin": "jiàqī",
+        "pinyin_numeric": "jia4qi1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "vacation"
+    },
+    {
+        "no": 697,
+        "word": "坚持",
+        "traditional": "堅持",
+        "pinyin": "jiānchí",
+        "pinyin_numeric": "jian1chi2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to persevere with; to persist in; to insist on"
+    },
+    {
+        "no": 698,
+        "word": "检查",
+        "traditional": "檢查",
+        "pinyin": "jiǎnchá",
+        "pinyin_numeric": "jian3cha2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "inspection; to examine; to inspect"
+    },
+    {
+        "no": 699,
+        "word": "检票",
+        "traditional": "檢票",
+        "pinyin": "jiǎnpiào",
+        "pinyin_numeric": "jian3piao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to inspect a ticket; to examine a ballot"
+    },
+    {
+        "no": 700,
+        "word": "简单",
+        "traditional": "簡單",
+        "pinyin": "jiǎndān",
+        "pinyin_numeric": "jian3dan1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "simple; not complicated"
+    },
+    {
+        "no": 701,
+        "word": "见面",
+        "traditional": "見面",
+        "pinyin": "jiànmiàn",
+        "pinyin_numeric": "jian4mian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to meet; to see each other"
+    },
+    {
+        "no": 702,
+        "word": "健康",
+        "traditional": "健康",
+        "pinyin": "jiànkāng",
+        "pinyin_numeric": "jian4kang1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "health; healthy"
+    },
+    {
+        "no": 703,
+        "word": "讲",
+        "traditional": "講",
+        "pinyin": "jiǎng",
+        "pinyin_numeric": "jiang3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to speak; to explain; to negotiate; to emphasize; to be particular about; as far as sth is concerned; speech; lecture"
+    },
+    {
+        "no": 704,
+        "word": "角",
+        "traditional": "角",
+        "pinyin": "jiǎo",
+        "pinyin_numeric": "jiao3",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "surname Jue"
+    },
+    {
+        "no": 705,
+        "word": "脚",
+        "traditional": "腳",
+        "pinyin": "jiǎo",
+        "pinyin_numeric": "jiao3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "foot; leg (of an animal or an object); base (of an object); classifier for kicks"
+    },
+    {
+        "no": 706,
+        "word": "接",
+        "traditional": "接",
+        "pinyin": "jiē",
+        "pinyin_numeric": "jie1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to receive; to answer (the phone); to meet or welcome sb; to connect; to catch; to join; to extend; to take one's turn on duty; to take over for sb"
+    },
+    {
+        "no": 707,
+        "word": "街",
+        "traditional": "街",
+        "pinyin": "jiē",
+        "pinyin_numeric": "jie1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "street"
+    },
+    {
+        "no": 708,
+        "word": "节",
+        "traditional": "節",
+        "pinyin": "jié",
+        "pinyin_numeric": "jie2",
+        "pos": "v,n,q",
+        "band": "HSK3",
+        "meaning_en": "see 节骨眼"
+    },
+    {
+        "no": 709,
+        "word": "节目",
+        "traditional": "節目",
+        "pinyin": "jiémù",
+        "pinyin_numeric": "jie2mu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "program; item (on a program)"
+    },
+    {
+        "no": 710,
+        "word": "节日",
+        "traditional": "節日",
+        "pinyin": "jiérì",
+        "pinyin_numeric": "jie2ri4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "holiday; festival"
+    },
+    {
+        "no": 711,
+        "word": "结婚",
+        "traditional": "結婚",
+        "pinyin": "jiéhūn",
+        "pinyin_numeric": "jie2hun1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to marry; to get married"
+    },
+    {
+        "no": 712,
+        "word": "结束",
+        "traditional": "結束",
+        "pinyin": "jiéshù",
+        "pinyin_numeric": "jie2shu4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "termination; to finish; to end; to conclude; to close"
+    },
+    {
+        "no": 713,
+        "word": "姐妹",
+        "traditional": "姐妹",
+        "pinyin": "jiěmèi",
+        "pinyin_numeric": "jie3mei4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sisters; siblings; sister (school, city etc)"
+    },
+    {
+        "no": 714,
+        "word": "解决",
+        "traditional": "解決",
+        "pinyin": "jiějué",
+        "pinyin_numeric": "jie3jue2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to solve; to resolve; to settle (a problem); to eliminate; to wipe out (an enemy, bandits etc)"
+    },
+    {
+        "no": 715,
+        "word": "借",
+        "traditional": "借",
+        "pinyin": "jiè",
+        "pinyin_numeric": "jie4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to lend; to borrow; by means of; to take (an opportunity)"
+    },
+    {
+        "no": 716,
+        "word": "斤",
+        "traditional": "斤",
+        "pinyin": "jīn",
+        "pinyin_numeric": "jin1",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "catty; (PRC) weight equal to 500 g; (Tw) weight equal to 600 g; (HK, Malaysia, Singapore) slightly over 604 g"
+    },
+    {
+        "no": 717,
+        "word": "经过",
+        "traditional": "經過",
+        "pinyin": "jīngguò",
+        "pinyin_numeric": "jing1guo4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to pass; to go through; process; course"
+    },
+    {
+        "no": 718,
+        "word": "经理",
+        "traditional": "經理",
+        "pinyin": "jīnglǐ",
+        "pinyin_numeric": "jing1li3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "manager; director"
+    },
+    {
+        "no": 719,
+        "word": "久",
+        "traditional": "久",
+        "pinyin": "jiǔ",
+        "pinyin_numeric": "jiu3",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "(long) time; (long) duration of time"
+    },
+    {
+        "no": 720,
+        "word": "酒",
+        "traditional": "酒",
+        "pinyin": "jiǔ",
+        "pinyin_numeric": "jiu3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "wine (esp. rice wine); liquor; spirits; alcoholic beverage"
+    },
+    {
+        "no": 721,
+        "word": "旧",
+        "traditional": "舊",
+        "pinyin": "jiù",
+        "pinyin_numeric": "jiu4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "old; opposite: new 新; former; worn (with age)"
+    },
+    {
+        "no": 722,
+        "word": "句",
+        "traditional": "句",
+        "pinyin": "jù",
+        "pinyin_numeric": "ju4",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "variant of 勾"
+    },
+    {
+        "no": 723,
+        "word": "句子",
+        "traditional": "句子",
+        "pinyin": "jùzi",
+        "pinyin_numeric": "ju4zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sentence"
+    },
+    {
+        "no": 724,
+        "word": "决定",
+        "traditional": "決定",
+        "pinyin": "juédìng",
+        "pinyin_numeric": "jue2ding4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to decide (to do something); to resolve; decision; certainly"
+    },
+    {
+        "no": 725,
+        "word": "卡",
+        "traditional": "卡",
+        "pinyin": "kǎ",
+        "pinyin_numeric": "ka3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "to stop; to block; (computing) (coll.) slow; (loanword) card; truck (from \"car\"); calorie (abbr. for 里); cassette"
+    },
+    {
+        "no": 726,
+        "word": "开花",
+        "traditional": "開花",
+        "pinyin": "kāihuā",
+        "pinyin_numeric": "kai1hua1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to bloom; to blossom; to flower; (fig.) to burst; to split open; (fig.) to burst with joy; (fig.) to spring up everywhere; to flourish"
+    },
+    {
+        "no": 727,
+        "word": "开会",
+        "traditional": "開會",
+        "pinyin": "kāihuì",
+        "pinyin_numeric": "kai1hui4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to hold a meeting; to attend a meeting"
+    },
+    {
+        "no": 728,
+        "word": "开机",
+        "traditional": "開機",
+        "pinyin": "kāijī",
+        "pinyin_numeric": "kai1ji1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to start an engine; to boot up (a computer); to press Ctrl-Alt-Delete; to begin shooting a film or TV show"
+    },
+    {
+        "no": 729,
+        "word": "开心",
+        "traditional": "開心",
+        "pinyin": "kāixīn",
+        "pinyin_numeric": "kai1xin1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "to feel happy; to rejoice; to have a great time; to make fun of sb"
+    },
+    {
+        "no": 730,
+        "word": "看来",
+        "traditional": "看來",
+        "pinyin": "kànlái",
+        "pinyin_numeric": "kan4lai2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "apparently; it seems that"
+    },
+    {
+        "no": 731,
+        "word": "可",
+        "traditional": "可",
+        "pinyin": "kě",
+        "pinyin_numeric": "ke3",
+        "pos": "d,c",
+        "band": "HSK3",
+        "meaning_en": "(prefix) can; may; able to; -able; to approve; to permit; to suit; (particle used for emphasis) certainly; very"
+    },
+    {
+        "no": 732,
+        "word": "可爱",
+        "traditional": "可愛",
+        "pinyin": "kě’ài",
+        "pinyin_numeric": "ke3’ai4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "adorable; cute; lovely"
+    },
+    {
+        "no": 733,
+        "word": "可是",
+        "traditional": "可是",
+        "pinyin": "kěshì",
+        "pinyin_numeric": "ke3shi4",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "but; however; (used for emphasis) indeed"
+    },
+    {
+        "no": 734,
+        "word": "渴",
+        "traditional": "渴",
+        "pinyin": "kě",
+        "pinyin_numeric": "ke3",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "thirsty"
+    },
+    {
+        "no": 735,
+        "word": "刻",
+        "traditional": "刻",
+        "pinyin": "kè",
+        "pinyin_numeric": "ke4",
+        "pos": "v,q",
+        "band": "HSK3",
+        "meaning_en": "quarter (hour); moment; to carve; to engrave; to cut; oppressive; classifier for short time intervals"
+    },
+    {
+        "no": 736,
+        "word": "客人",
+        "traditional": "客人",
+        "pinyin": "kèrén",
+        "pinyin_numeric": "ke4ren2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "visitor; guest; customer; client"
+    },
+    {
+        "no": 737,
+        "word": "课本",
+        "traditional": "課本",
+        "pinyin": "kèběn",
+        "pinyin_numeric": "ke4ben3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "textbook"
+    },
+    {
+        "no": 738,
+        "word": "课文",
+        "traditional": "課文",
+        "pinyin": "kèwén",
+        "pinyin_numeric": "ke4wen2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "text"
+    },
+    {
+        "no": 739,
+        "word": "空调",
+        "traditional": "空調",
+        "pinyin": "kōngtiáo",
+        "pinyin_numeric": "kong1tiao2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "air conditioning; air conditioner (including units that have a heating mode)"
+    },
+    {
+        "no": 740,
+        "word": "哭",
+        "traditional": "哭",
+        "pinyin": "kū",
+        "pinyin_numeric": "ku1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to cry; to weep"
+    },
+    {
+        "no": 741,
+        "word": "筷子",
+        "traditional": "筷子",
+        "pinyin": "kuàizi",
+        "pinyin_numeric": "kuai4zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "chopsticks"
+    },
+    {
+        "no": 742,
+        "word": "矿泉水",
+        "traditional": "礦泉水",
+        "pinyin": "kuàngquánshuǐ",
+        "pinyin_numeric": "kuang4quan2shui3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "mineral water"
+    },
+    {
+        "no": 743,
+        "word": "来自",
+        "traditional": "來自",
+        "pinyin": "láizì",
+        "pinyin_numeric": "lai2zi4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to come from (a place); From: (in email header)"
+    },
+    {
+        "no": 744,
+        "word": "蓝",
+        "traditional": "藍",
+        "pinyin": "lán",
+        "pinyin_numeric": "lan2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "surname Lan"
+    },
+    {
+        "no": 745,
+        "word": "老",
+        "traditional": "老",
+        "pinyin": "lǎo",
+        "pinyin_numeric": "lao3",
+        "pos": "a,d,h",
+        "band": "HSK3",
+        "meaning_en": "prefix used before the surname of a person or a numeral indicating the order of birth of the children in a family or to indicate affection or familiarity; old (of people); venerable (person); experienced; of long standing; always; all the time; of the past; very; outdated; (of meat etc) tough"
+    },
+    {
+        "no": 746,
+        "word": "老人",
+        "traditional": "老人",
+        "pinyin": "lǎorén",
+        "pinyin_numeric": "lao3ren2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "old man or woman; the elderly; one's aged parents or grandparents"
+    },
+    {
+        "no": 747,
+        "word": "离开",
+        "traditional": "離開",
+        "pinyin": "líkāi",
+        "pinyin_numeric": "li2kai1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to depart; to leave"
+    },
+    {
+        "no": 748,
+        "word": "礼物",
+        "traditional": "禮物",
+        "pinyin": "lǐwù",
+        "pinyin_numeric": "li3wu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "gift; present"
+    },
+    {
+        "no": 749,
+        "word": "历史",
+        "traditional": "歷史",
+        "pinyin": "lìshǐ",
+        "pinyin_numeric": "li4shi3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "history"
+    },
+    {
+        "no": 750,
+        "word": "脸",
+        "traditional": "臉",
+        "pinyin": "liǎn",
+        "pinyin_numeric": "lian3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "face"
+    },
+    {
+        "no": 751,
+        "word": "练",
+        "traditional": "練",
+        "pinyin": "liàn",
+        "pinyin_numeric": "lian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to practice; to train; to drill; to perfect (one's skill); exercise; (literary) white silk; to boil and scour raw silk"
+    },
+    {
+        "no": 752,
+        "word": "练习",
+        "traditional": "練習",
+        "pinyin": "liànxí",
+        "pinyin_numeric": "lian4xi2",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to practice; exercise; drill; practice"
+    },
+    {
+        "no": 753,
+        "word": "凉快",
+        "traditional": "涼快",
+        "pinyin": "liángkuai",
+        "pinyin_numeric": "liang2kuai",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "nice and cold; pleasantly cool"
+    },
+    {
+        "no": 754,
+        "word": "辆",
+        "traditional": "輛",
+        "pinyin": "liàng",
+        "pinyin_numeric": "liang4",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "classifier for vehicles"
+    },
+    {
+        "no": 755,
+        "word": "聊",
+        "traditional": "聊",
+        "pinyin": "liáo",
+        "pinyin_numeric": "liao2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to chat; to depend upon (literary); temporarily; just; slightly"
+    },
+    {
+        "no": 756,
+        "word": "聊天儿",
+        "traditional": "聊天兒",
+        "pinyin": "liáotiānr",
+        "pinyin_numeric": "liao2tianr1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "erhua variant of 聊天; to chat; to gossip"
+    },
+    {
+        "no": 757,
+        "word": "了解",
+        "traditional": "了解",
+        "pinyin": "liǎojiě",
+        "pinyin_numeric": "liao3jie3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to understand; to realize; to find out"
+    },
+    {
+        "no": 758,
+        "word": "邻居",
+        "traditional": "鄰居",
+        "pinyin": "línjū",
+        "pinyin_numeric": "lin2ju1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "neighbor; next door"
+    },
+    {
+        "no": 759,
+        "word": "留学",
+        "traditional": "留學",
+        "pinyin": "liúxué",
+        "pinyin_numeric": "liu2xue2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to study abroad"
+    },
+    {
+        "no": 760,
+        "word": "留学生",
+        "traditional": "留學生",
+        "pinyin": "liúxuéshēng",
+        "pinyin_numeric": "liu2xue2sheng1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "student studying abroad; (foreign) exchange student"
+    },
+    {
+        "no": 761,
+        "word": "楼梯",
+        "traditional": "樓梯",
+        "pinyin": "lóutī",
+        "pinyin_numeric": "lou2ti1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "stair; staircase"
+    },
+    {
+        "no": 762,
+        "word": "路边",
+        "traditional": "路邊",
+        "pinyin": "lùbiān",
+        "pinyin_numeric": "lu4bian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "curb; roadside; wayside"
+    },
+    {
+        "no": 763,
+        "word": "路口",
+        "traditional": "路口",
+        "pinyin": "lùkǒu",
+        "pinyin_numeric": "lu4kou3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "crossing; intersection (of roads)"
+    },
+    {
+        "no": 764,
+        "word": "马",
+        "traditional": "馬",
+        "pinyin": "mǎ",
+        "pinyin_numeric": "ma3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Ma; abbr. for Malaysia 马来西亚"
+    },
+    {
+        "no": 765,
+        "word": "马路",
+        "traditional": "馬路",
+        "pinyin": "mǎlù",
+        "pinyin_numeric": "ma3lu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "street; road"
+    },
+    {
+        "no": 766,
+        "word": "马上",
+        "traditional": "馬上",
+        "pinyin": "mǎshàng",
+        "pinyin_numeric": "ma3shang4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "at once; right away; immediately; on horseback (i.e. by military force)"
+    },
+    {
+        "no": 767,
+        "word": "满意",
+        "traditional": "滿意",
+        "pinyin": "mǎnyì",
+        "pinyin_numeric": "man3yi4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "satisfied; pleased; to one's satisfaction"
+    },
+    {
+        "no": 768,
+        "word": "毛",
+        "traditional": "毛",
+        "pinyin": "máo",
+        "pinyin_numeric": "mao2",
+        "pos": "n,q",
+        "band": "HSK3",
+        "meaning_en": "surname Mao"
+    },
+    {
+        "no": 769,
+        "word": "米",
+        "traditional": "米",
+        "pinyin": "mǐ",
+        "pinyin_numeric": "mi3",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "surname Mi"
+    },
+    {
+        "no": 770,
+        "word": "面前",
+        "traditional": "面前",
+        "pinyin": "miànqián",
+        "pinyin_numeric": "mian4qian2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "in front of; facing; (in the) presence (of)"
+    },
+    {
+        "no": 771,
+        "word": "名单",
+        "traditional": "名單",
+        "pinyin": "míngdān",
+        "pinyin_numeric": "ming2dan1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "list of names"
+    },
+    {
+        "no": 772,
+        "word": "名人",
+        "traditional": "名人",
+        "pinyin": "míngrén",
+        "pinyin_numeric": "ming2ren2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "personage; celebrity"
+    },
+    {
+        "no": 773,
+        "word": "明白",
+        "traditional": "明白",
+        "pinyin": "míngbai",
+        "pinyin_numeric": "ming2bai",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "clear; obvious; unequivocal; to understand; to realize"
+    },
+    {
+        "no": 774,
+        "word": "男人",
+        "traditional": "男人",
+        "pinyin": "nánrén",
+        "pinyin_numeric": "nan2ren2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "a man; a male; men"
+    },
+    {
+        "no": 775,
+        "word": "男生",
+        "traditional": "男生",
+        "pinyin": "nánshēng",
+        "pinyin_numeric": "nan2sheng1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "schoolboy; male student; boy; guy (young adult male)"
+    },
+    {
+        "no": 776,
+        "word": "南",
+        "traditional": "南",
+        "pinyin": "nán",
+        "pinyin_numeric": "nan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Nan"
+    },
+    {
+        "no": 777,
+        "word": "南方",
+        "traditional": "南方",
+        "pinyin": "nánfāng",
+        "pinyin_numeric": "nan2fang1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "south; the southern part of the country; the South"
+    },
+    {
+        "no": 778,
+        "word": "难",
+        "traditional": "難",
+        "pinyin": "nán",
+        "pinyin_numeric": "nan2",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "difficult (to...); problem; difficulty; difficult; not good"
+    },
+    {
+        "no": 779,
+        "word": "难过",
+        "traditional": "難過",
+        "pinyin": "nánguò",
+        "pinyin_numeric": "nan2guo4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "to feel sad; to feel unwell; (of life) to be difficult"
+    },
+    {
+        "no": 780,
+        "word": "难看",
+        "traditional": "難看",
+        "pinyin": "nánkàn",
+        "pinyin_numeric": "nan2kan4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "ugly; unsightly"
+    },
+    {
+        "no": 781,
+        "word": "难题",
+        "traditional": "難題",
+        "pinyin": "nántí",
+        "pinyin_numeric": "nan2ti2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "difficult problem"
+    },
+    {
+        "no": 782,
+        "word": "难听",
+        "traditional": "難聽",
+        "pinyin": "nántīng",
+        "pinyin_numeric": "nan2ting1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "unpleasant to hear; coarse; vulgar; offensive; shameful"
+    },
+    {
+        "no": 783,
+        "word": "年级",
+        "traditional": "年級",
+        "pinyin": "niánjí",
+        "pinyin_numeric": "nian2ji2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "grade; year (in school, college etc)"
+    },
+    {
+        "no": 784,
+        "word": "年轻",
+        "traditional": "年輕",
+        "pinyin": "niánqīng",
+        "pinyin_numeric": "nian2qing1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "young"
+    },
+    {
+        "no": 785,
+        "word": "牛",
+        "traditional": "牛",
+        "pinyin": "niú",
+        "pinyin_numeric": "niu2",
+        "pos": "n,a",
+        "band": "HSK3",
+        "meaning_en": "surname Niu"
+    },
+    {
+        "no": 786,
+        "word": "努力",
+        "traditional": "努力",
+        "pinyin": "nǔlì",
+        "pinyin_numeric": "nu3li4",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "to make an effort; to try hard; to strive; hard-working; conscientious"
+    },
+    {
+        "no": 787,
+        "word": "女人",
+        "traditional": "女人",
+        "pinyin": "nǚrén",
+        "pinyin_numeric": "nv3ren2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "woman"
+    },
+    {
+        "no": 788,
+        "word": "女生",
+        "traditional": "女生",
+        "pinyin": "nǚshēng",
+        "pinyin_numeric": "nv3sheng1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "schoolgirl; female student; girl"
+    },
+    {
+        "no": 789,
+        "word": "爬",
+        "traditional": "爬",
+        "pinyin": "pá",
+        "pinyin_numeric": "pa2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to crawl; to climb; to get up or sit up"
+    },
+    {
+        "no": 790,
+        "word": "怕",
+        "traditional": "怕",
+        "pinyin": "pà",
+        "pinyin_numeric": "pa4",
+        "pos": "v,d",
+        "band": "HSK3",
+        "meaning_en": "surname Pa"
+    },
+    {
+        "no": 791,
+        "word": "拍照",
+        "traditional": "拍照",
+        "pinyin": "pāizhào",
+        "pinyin_numeric": "pai1zhao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to take a picture"
+    },
+    {
+        "no": 792,
+        "word": "盘子",
+        "traditional": "盤子",
+        "pinyin": "pánzi",
+        "pinyin_numeric": "pan2zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "tray; plate; dish"
+    },
+    {
+        "no": 793,
+        "word": "胖",
+        "traditional": "胖",
+        "pinyin": "pàng",
+        "pinyin_numeric": "pang4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "healthy; at ease"
+    },
+    {
+        "no": 794,
+        "word": "啤酒",
+        "traditional": "啤酒",
+        "pinyin": "píjiǔ",
+        "pinyin_numeric": "pi2jiu3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "beer (loanword)"
+    },
+    {
+        "no": 795,
+        "word": "平时",
+        "traditional": "平時",
+        "pinyin": "píngshí",
+        "pinyin_numeric": "ping2shi2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "ordinarily; in normal times; in peacetime"
+    },
+    {
+        "no": 796,
+        "word": "瓶子",
+        "traditional": "瓶子",
+        "pinyin": "píngzi",
+        "pinyin_numeric": "ping2zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "bottle"
+    },
+    {
+        "no": 797,
+        "word": "其实",
+        "traditional": "其實",
+        "pinyin": "qíshí",
+        "pinyin_numeric": "qi2shi2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "actually; in fact; really"
+    },
+    {
+        "no": 798,
+        "word": "其他",
+        "traditional": "其他",
+        "pinyin": "qítā",
+        "pinyin_numeric": "qi2ta1",
+        "pos": "r",
+        "band": "HSK3",
+        "meaning_en": "other; (sth or sb) else; the rest"
+    },
+    {
+        "no": 799,
+        "word": "奇怪",
+        "traditional": "奇怪",
+        "pinyin": "qíguài",
+        "pinyin_numeric": "qi2guai4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "strange; odd; to marvel; to be baffled"
+    },
+    {
+        "no": 800,
+        "word": "骑",
+        "traditional": "騎",
+        "pinyin": "qí",
+        "pinyin_numeric": "qi2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "(Tw) saddle horse; mounted soldier"
+    },
+    {
+        "no": 801,
+        "word": "起",
+        "traditional": "起",
+        "pinyin": "qǐ",
+        "pinyin_numeric": "qi3",
+        "pos": "v,q",
+        "band": "HSK3",
+        "meaning_en": "to rise; to raise; to get up; to set out; to start; to appear; to launch; to initiate (action); to draft; to establish; to get (from a depot or counter); verb suffix, to start; starting from (a time, place, price etc); classifier for occurrences or unpredictable events: case, instance; classifier for groups: batch, group"
+    },
+    {
+        "no": 802,
+        "word": "起飞",
+        "traditional": "起飛",
+        "pinyin": "qǐfēi",
+        "pinyin_numeric": "qi3fei1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "(of an aircraft) to take off"
+    },
+    {
+        "no": 803,
+        "word": "汽车",
+        "traditional": "汽車",
+        "pinyin": "qìchē",
+        "pinyin_numeric": "qi4che1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "car; automobile; bus"
+    },
+    {
+        "no": 804,
+        "word": "铅笔",
+        "traditional": "鉛筆",
+        "pinyin": "qiānbǐ",
+        "pinyin_numeric": "qian1bi3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "(lead) pencil"
+    },
+    {
+        "no": 805,
+        "word": "前年",
+        "traditional": "前年",
+        "pinyin": "qiánnián",
+        "pinyin_numeric": "qian2nian2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the year before last"
+    },
+    {
+        "no": 806,
+        "word": "前天",
+        "traditional": "前天",
+        "pinyin": "qiántiān",
+        "pinyin_numeric": "qian2tian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the day before yesterday"
+    },
+    {
+        "no": 807,
+        "word": "清楚",
+        "traditional": "清楚",
+        "pinyin": "qīngchu",
+        "pinyin_numeric": "qing1chu",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "clear; distinct; to understand thoroughly; to be clear about"
+    },
+    {
+        "no": 808,
+        "word": "请假",
+        "traditional": "請假",
+        "pinyin": "qǐngjià",
+        "pinyin_numeric": "qing3jia4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to request leave of absence"
+    },
+    {
+        "no": 809,
+        "word": "请客",
+        "traditional": "請客",
+        "pinyin": "qǐngkè",
+        "pinyin_numeric": "qing3ke4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to give a dinner party; to entertain guests; to invite to dinner"
+    },
+    {
+        "no": 810,
+        "word": "秋天",
+        "traditional": "秋天",
+        "pinyin": "qiūtiān",
+        "pinyin_numeric": "qiu1tian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "autumn"
+    },
+    {
+        "no": 811,
+        "word": "球场",
+        "traditional": "球場",
+        "pinyin": "qiúchǎng",
+        "pinyin_numeric": "qiu2chang3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "stadium; sports ground; court; pitch; field; golf course"
+    },
+    {
+        "no": 812,
+        "word": "裙子",
+        "traditional": "裙子",
+        "pinyin": "qúnzi",
+        "pinyin_numeric": "qun2zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "skirt"
+    },
+    {
+        "no": 813,
+        "word": "然后",
+        "traditional": "然後",
+        "pinyin": "ránhòu",
+        "pinyin_numeric": "ran2hou4",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "then; after that; afterwards"
+    },
+    {
+        "no": 814,
+        "word": "热情",
+        "traditional": "熱情",
+        "pinyin": "rèqíng",
+        "pinyin_numeric": "re4qing2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "cordial; enthusiastic; passion; passionate; passionately"
+    },
+    {
+        "no": 815,
+        "word": "认得",
+        "traditional": "認得",
+        "pinyin": "rènde",
+        "pinyin_numeric": "ren4de",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to recognize; to remember sth (or sb) on seeing it; to know"
+    },
+    {
+        "no": 816,
+        "word": "认为",
+        "traditional": "認為",
+        "pinyin": "rènwéi",
+        "pinyin_numeric": "ren4wei2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to believe; to think; to consider; to feel"
+    },
+    {
+        "no": 817,
+        "word": "认真",
+        "traditional": "認真",
+        "pinyin": "rènzhēn",
+        "pinyin_numeric": "ren4zhen1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "conscientious; earnest; serious; to take seriously; to take to heart"
+    },
+    {
+        "no": 818,
+        "word": "容易",
+        "traditional": "容易",
+        "pinyin": "róngyì",
+        "pinyin_numeric": "rong2yi4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "easy; straightforward; likely; liable to; apt to"
+    },
+    {
+        "no": 819,
+        "word": "如果",
+        "traditional": "如果",
+        "pinyin": "rúguǒ",
+        "pinyin_numeric": "ru2guo3",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "if; in case; in the event that"
+    },
+    {
+        "no": 820,
+        "word": "伞",
+        "traditional": "傘",
+        "pinyin": "sǎn",
+        "pinyin_numeric": "san3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "umbrella; parasol"
+    },
+    {
+        "no": 821,
+        "word": "扫",
+        "traditional": "掃",
+        "pinyin": "sǎo",
+        "pinyin_numeric": "sao3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to sweep"
+    },
+    {
+        "no": 822,
+        "word": "沙发",
+        "traditional": "沙發",
+        "pinyin": "shāfā",
+        "pinyin_numeric": "sha1fa1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sofa (loanword); (Internet slang) the first reply or replier to a forum post"
+    },
+    {
+        "no": 823,
+        "word": "山",
+        "traditional": "山",
+        "pinyin": "shān",
+        "pinyin_numeric": "shan1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Shan"
+    },
+    {
+        "no": 824,
+        "word": "上衣",
+        "traditional": "上衣",
+        "pinyin": "shàngyī",
+        "pinyin_numeric": "shang4yi1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "jacket; upper outer garment"
+    },
+    {
+        "no": 825,
+        "word": "勺子",
+        "traditional": "勺子",
+        "pinyin": "sháozi",
+        "pinyin_numeric": "shao2zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "scoop; ladle"
+    },
+    {
+        "no": 826,
+        "word": "身边",
+        "traditional": "身邊",
+        "pinyin": "shēnbiān",
+        "pinyin_numeric": "shen1bian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "at one's side; on hand"
+    },
+    {
+        "no": 827,
+        "word": "身高",
+        "traditional": "身高",
+        "pinyin": "shēngāo",
+        "pinyin_numeric": "shen1gao1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "(a person's) height"
+    },
+    {
+        "no": 828,
+        "word": "生活",
+        "traditional": "生活",
+        "pinyin": "shēnghuó",
+        "pinyin_numeric": "sheng1huo2",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to live; life; livelihood"
+    },
+    {
+        "no": 829,
+        "word": "生气",
+        "traditional": "生氣",
+        "pinyin": "shēngqì",
+        "pinyin_numeric": "sheng1qi4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to get angry; to take offense; angry; vitality; liveliness"
+    },
+    {
+        "no": 830,
+        "word": "声",
+        "traditional": "聲",
+        "pinyin": "shēng",
+        "pinyin_numeric": "sheng1",
+        "pos": "n,q",
+        "band": "HSK3",
+        "meaning_en": "sound; voice; tone; noise; reputation; classifier for sounds"
+    },
+    {
+        "no": 831,
+        "word": "声音",
+        "traditional": "聲音",
+        "pinyin": "shēngyīn",
+        "pinyin_numeric": "sheng1yin1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "voice; sound"
+    },
+    {
+        "no": 832,
+        "word": "世界",
+        "traditional": "世界",
+        "pinyin": "shìjiè",
+        "pinyin_numeric": "shi4jie4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "world"
+    },
+    {
+        "no": 833,
+        "word": "市",
+        "traditional": "市",
+        "pinyin": "shì",
+        "pinyin_numeric": "shi4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "market; city"
+    },
+    {
+        "no": 834,
+        "word": "试",
+        "traditional": "試",
+        "pinyin": "shì",
+        "pinyin_numeric": "shi4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to test; to try; experiment; examination; test"
+    },
+    {
+        "no": 835,
+        "word": "室",
+        "traditional": "室",
+        "pinyin": "shì",
+        "pinyin_numeric": "shi4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Shi"
+    },
+    {
+        "no": 836,
+        "word": "收",
+        "traditional": "收",
+        "pinyin": "shōu",
+        "pinyin_numeric": "shou1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to receive; to accept; to collect; to put away; to restrain; to stop; in care of (used on address line after name)"
+    },
+    {
+        "no": 837,
+        "word": "收到",
+        "traditional": "收到",
+        "pinyin": "shōudào",
+        "pinyin_numeric": "shou1dao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to receive"
+    },
+    {
+        "no": 838,
+        "word": "受",
+        "traditional": "受",
+        "pinyin": "shòu",
+        "pinyin_numeric": "shou4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to receive; to accept; to suffer; subjected to; to bear; to stand; pleasant; (passive marker)"
+    },
+    {
+        "no": 839,
+        "word": "受到",
+        "traditional": "受到",
+        "pinyin": "shòudào",
+        "pinyin_numeric": "shou4dao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to receive (praise, an education, punishment etc); to be ...ed (praised, educated, punished etc)"
+    },
+    {
+        "no": 840,
+        "word": "瘦",
+        "traditional": "瘦",
+        "pinyin": "shòu",
+        "pinyin_numeric": "shou4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "thin; to lose weight; (of clothing) tight; (of meat) lean; (of land) unproductive"
+    },
+    {
+        "no": 841,
+        "word": "叔叔",
+        "traditional": "叔叔",
+        "pinyin": "shūshu",
+        "pinyin_numeric": "shu1shu",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "father's younger brother; uncle; Taiwan pr. [shú shu]"
+    },
+    {
+        "no": 842,
+        "word": "树",
+        "traditional": "樹",
+        "pinyin": "shù",
+        "pinyin_numeric": "shu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "tree; to cultivate; to set up"
+    },
+    {
+        "no": 843,
+        "word": "数学",
+        "traditional": "數學",
+        "pinyin": "shùxué",
+        "pinyin_numeric": "shu4xue2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "mathematics; mathematical"
+    },
+    {
+        "no": 844,
+        "word": "刷",
+        "traditional": "刷",
+        "pinyin": "shuā",
+        "pinyin_numeric": "shua1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to brush; to paint; to daub; to paste up; to skip class (of students); to fire from a job"
+    },
+    {
+        "no": 845,
+        "word": "双",
+        "traditional": "雙",
+        "pinyin": "shuāng",
+        "pinyin_numeric": "shuang1",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "surname Shuang"
+    },
+    {
+        "no": 846,
+        "word": "水平",
+        "traditional": "水平",
+        "pinyin": "shuǐpíng",
+        "pinyin_numeric": "shui3ping2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "level (of achievement etc); standard; horizontal"
+    },
+    {
+        "no": 847,
+        "word": "司机",
+        "traditional": "司機",
+        "pinyin": "sījī",
+        "pinyin_numeric": "si1ji1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "chauffeur; driver"
+    },
+    {
+        "no": 848,
+        "word": "四季",
+        "traditional": "四季",
+        "pinyin": "sìjì",
+        "pinyin_numeric": "si4ji4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "four seasons, namely: spring 春, summer 夏, autumn 秋 and winter 冬"
+    },
+    {
+        "no": 849,
+        "word": "太阳",
+        "traditional": "太陽",
+        "pinyin": "tàiyáng",
+        "pinyin_numeric": "tai4yang2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sun; abbr. for 太阳穴"
+    },
+    {
+        "no": 850,
+        "word": "糖",
+        "traditional": "糖",
+        "pinyin": "táng",
+        "pinyin_numeric": "tang2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sugar; sweets; candy"
+    },
+    {
+        "no": 851,
+        "word": "特别",
+        "traditional": "特別",
+        "pinyin": "tèbié",
+        "pinyin_numeric": "te4bie2",
+        "pos": "a,d",
+        "band": "HSK3",
+        "meaning_en": "unusual; special; very; especially; particularly; expressly; for a specific purpose; (often followed by 是) in particular"
+    },
+    {
+        "no": 852,
+        "word": "提高",
+        "traditional": "提高",
+        "pinyin": "tígāo",
+        "pinyin_numeric": "ti2gao1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to raise; to increase; to improve"
+    },
+    {
+        "no": 853,
+        "word": "体育",
+        "traditional": "體育",
+        "pinyin": "tǐyù",
+        "pinyin_numeric": "ti3yu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sports; physical education"
+    },
+    {
+        "no": 854,
+        "word": "体育馆",
+        "traditional": "體育館",
+        "pinyin": "tǐyùguǎn",
+        "pinyin_numeric": "ti3yu4guan3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "gym; gymnasium; stadium"
+    },
+    {
+        "no": 855,
+        "word": "甜",
+        "traditional": "甜",
+        "pinyin": "tián",
+        "pinyin_numeric": "tian2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "sweet"
+    },
+    {
+        "no": 856,
+        "word": "跳",
+        "traditional": "跳",
+        "pinyin": "tiào",
+        "pinyin_numeric": "tiao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to jump; to hop; to skip over; to bounce; to palpitate"
+    },
+    {
+        "no": 857,
+        "word": "听说",
+        "traditional": "聽說",
+        "pinyin": "tīngshuō",
+        "pinyin_numeric": "ting1shuo1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to hear (sth said); one hears (that); hearsay; listening and speaking"
+    },
+    {
+        "no": 858,
+        "word": "挺",
+        "traditional": "挺",
+        "pinyin": "tǐng",
+        "pinyin_numeric": "ting3",
+        "pos": "v,d",
+        "band": "HSK3",
+        "meaning_en": "straight; erect; to stick out (a part of the body); to (physically) straighten up; to support; to withstand; outstanding; (coll.) quite; very; classifier for machine guns"
+    },
+    {
+        "no": 859,
+        "word": "同事",
+        "traditional": "同事",
+        "pinyin": "tóngshì",
+        "pinyin_numeric": "tong2shi4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "colleague; co-worker"
+    },
+    {
+        "no": 860,
+        "word": "同意",
+        "traditional": "同意",
+        "pinyin": "tóngyì",
+        "pinyin_numeric": "tong2yi4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to agree; to consent; to approve"
+    },
+    {
+        "no": 861,
+        "word": "头发",
+        "traditional": "頭髮",
+        "pinyin": "tóufa",
+        "pinyin_numeric": "tou2fa",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "hair (on the head)"
+    },
+    {
+        "no": 862,
+        "word": "突然",
+        "traditional": "突然",
+        "pinyin": "tūrán",
+        "pinyin_numeric": "tu1ran2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "sudden; abrupt; unexpected"
+    },
+    {
+        "no": 863,
+        "word": "图书馆",
+        "traditional": "圖書館",
+        "pinyin": "túshūguǎn",
+        "pinyin_numeric": "tu2shu1guan3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "library"
+    },
+    {
+        "no": 864,
+        "word": "腿",
+        "traditional": "腿",
+        "pinyin": "tuǐ",
+        "pinyin_numeric": "tui3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "leg"
+    },
+    {
+        "no": 865,
+        "word": "外地",
+        "traditional": "外地",
+        "pinyin": "wàidì",
+        "pinyin_numeric": "wai4di4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "parts of the country other than where one is"
+    },
+    {
+        "no": 866,
+        "word": "外卖",
+        "traditional": "外賣",
+        "pinyin": "wàimài",
+        "pinyin_numeric": "wai4mai4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "(of a restaurant) to provide a takeout or home delivery meal; takeout (business); takeout (meal)"
+    },
+    {
+        "no": 867,
+        "word": "外语",
+        "traditional": "外語",
+        "pinyin": "wàiyǔ",
+        "pinyin_numeric": "wai4yu3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "foreign language"
+    },
+    {
+        "no": 868,
+        "word": "完成",
+        "traditional": "完成",
+        "pinyin": "wánchéng",
+        "pinyin_numeric": "wan2cheng2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to complete; to accomplish"
+    },
+    {
+        "no": 869,
+        "word": "晚点",
+        "traditional": "晚點",
+        "pinyin": "wǎndiǎn",
+        "pinyin_numeric": "wan3dian3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "(of trains etc) late; delayed; behind schedule; light dinner"
+    },
+    {
+        "no": 870,
+        "word": "晚会",
+        "traditional": "晚會",
+        "pinyin": "wǎnhuì",
+        "pinyin_numeric": "wan3hui4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "evening party"
+    },
+    {
+        "no": 871,
+        "word": "碗",
+        "traditional": "㼝",
+        "pinyin": "wǎn",
+        "pinyin_numeric": "wan3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "variant of 碗"
+    },
+    {
+        "no": 872,
+        "word": "网球",
+        "traditional": "網球",
+        "pinyin": "wǎngqiú",
+        "pinyin_numeric": "wang3qiu2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "tennis; tennis ball"
+    },
+    {
+        "no": 873,
+        "word": "网站",
+        "traditional": "網站",
+        "pinyin": "wǎngzhàn",
+        "pinyin_numeric": "wang3zhan4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "website; network station; node"
+    },
+    {
+        "no": 874,
+        "word": "忘记",
+        "traditional": "忘記",
+        "pinyin": "wàngjì",
+        "pinyin_numeric": "wang4ji4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to forget"
+    },
+    {
+        "no": 875,
+        "word": "卫生间",
+        "traditional": "衛生間",
+        "pinyin": "wèishēngjiān",
+        "pinyin_numeric": "wei4sheng1jian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "bathroom; toilet; WC"
+    },
+    {
+        "no": 876,
+        "word": "为",
+        "traditional": "為",
+        "pinyin": "wèi",
+        "pinyin_numeric": "wei4",
+        "pos": "p",
+        "band": "HSK3",
+        "meaning_en": "as (in the capacity of); to take sth as; to act as; to serve as; to behave as; to become; to be; to do; by (in the passive voice)"
+    },
+    {
+        "no": 877,
+        "word": "为了",
+        "traditional": "為了",
+        "pinyin": "wèile",
+        "pinyin_numeric": "wei4le",
+        "pos": "p",
+        "band": "HSK3",
+        "meaning_en": "for; for the purpose of; in order to"
+    },
+    {
+        "no": 878,
+        "word": "文化",
+        "traditional": "文化",
+        "pinyin": "wénhuà",
+        "pinyin_numeric": "wen2hua4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "culture; civilization; cultural"
+    },
+    {
+        "no": 879,
+        "word": "屋子",
+        "traditional": "屋子",
+        "pinyin": "wūzi",
+        "pinyin_numeric": "wu1zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "house; room"
+    },
+    {
+        "no": 880,
+        "word": "西",
+        "traditional": "西",
+        "pinyin": "xī",
+        "pinyin_numeric": "xi1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the West; abbr. for Spain 牙; Spanish"
+    },
+    {
+        "no": 881,
+        "word": "西北",
+        "traditional": "西北",
+        "pinyin": "xīběi",
+        "pinyin_numeric": "xi1bei3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "Northwest China (Shaanxi, Gansu, Qinghai, Ningxia, Xinjiang)"
+    },
+    {
+        "no": 882,
+        "word": "西方",
+        "traditional": "西方",
+        "pinyin": "xīfāng",
+        "pinyin_numeric": "xi1fang1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the West; the Occident; Western countries"
+    },
+    {
+        "no": 883,
+        "word": "西瓜",
+        "traditional": "西瓜",
+        "pinyin": "xīguā",
+        "pinyin_numeric": "xi1gua1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "watermelon"
+    },
+    {
+        "no": 884,
+        "word": "西南",
+        "traditional": "西南",
+        "pinyin": "xīnán",
+        "pinyin_numeric": "xi1nan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "southwest"
+    },
+    {
+        "no": 885,
+        "word": "习惯",
+        "traditional": "習慣",
+        "pinyin": "xíguàn",
+        "pinyin_numeric": "xi2guan4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "habit; custom; usual practice; to be used to"
+    },
+    {
+        "no": 886,
+        "word": "洗衣机",
+        "traditional": "洗衣機",
+        "pinyin": "xǐyījī",
+        "pinyin_numeric": "xi3yi1ji1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "washing machine; washer"
+    },
+    {
+        "no": 887,
+        "word": "洗澡",
+        "traditional": "洗澡",
+        "pinyin": "xǐzǎo",
+        "pinyin_numeric": "xi3zao3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to bathe; to take a shower"
+    },
+    {
+        "no": 888,
+        "word": "喜爱",
+        "traditional": "喜愛",
+        "pinyin": "xǐ’ài",
+        "pinyin_numeric": "xi3’ai4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to like; to love; to be fond of; favorite"
+    },
+    {
+        "no": 889,
+        "word": "夏天",
+        "traditional": "夏天",
+        "pinyin": "xiàtiān",
+        "pinyin_numeric": "xia4tian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "summer"
+    },
+    {
+        "no": 890,
+        "word": "先",
+        "traditional": "先",
+        "pinyin": "xiān",
+        "pinyin_numeric": "xian1",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "early; prior; former; in advance; first"
+    },
+    {
+        "no": 891,
+        "word": "相信",
+        "traditional": "相信",
+        "pinyin": "xiāngxìn",
+        "pinyin_numeric": "xiang1xin4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to be convinced (that sth is true); to believe; to accept sth as true"
+    },
+    {
+        "no": 892,
+        "word": "香蕉",
+        "traditional": "香蕉",
+        "pinyin": "xiāngjiāo",
+        "pinyin_numeric": "xiang1jiao1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "banana"
+    },
+    {
+        "no": 893,
+        "word": "箱子",
+        "traditional": "箱子",
+        "pinyin": "xiāngzi",
+        "pinyin_numeric": "xiang1zi",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "suitcase; chest; box; case; trunk"
+    },
+    {
+        "no": 894,
+        "word": "向",
+        "traditional": "向",
+        "pinyin": "xiàng",
+        "pinyin_numeric": "xiang4",
+        "pos": "v,p",
+        "band": "HSK3",
+        "meaning_en": "surname Xiang"
+    },
+    {
+        "no": 895,
+        "word": "相机",
+        "traditional": "相機",
+        "pinyin": "xiàngjī",
+        "pinyin_numeric": "xiang4ji1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "camera (abbr. for 照相机); at the opportune moment; as the circumstances allow"
+    },
+    {
+        "no": 896,
+        "word": "像",
+        "traditional": "像",
+        "pinyin": "xiàng",
+        "pinyin_numeric": "xiang4",
+        "pos": "v,n,d",
+        "band": "HSK3",
+        "meaning_en": "to resemble; to be like; to look as if; such as; appearance; image; portrait; image under a mapping (math.)"
+    },
+    {
+        "no": 897,
+        "word": "小区",
+        "traditional": "小區",
+        "pinyin": "xiǎoqū",
+        "pinyin_numeric": "xiao3qu1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "neighborhood; district"
+    },
+    {
+        "no": 898,
+        "word": "小心",
+        "traditional": "小心",
+        "pinyin": "xiǎoxīn",
+        "pinyin_numeric": "xiao3xin1",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "to be careful; to take care"
+    },
+    {
+        "no": 899,
+        "word": "校园",
+        "traditional": "校園",
+        "pinyin": "xiàoyuán",
+        "pinyin_numeric": "xiao4yuan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "campus"
+    },
+    {
+        "no": 900,
+        "word": "校长",
+        "traditional": "校長",
+        "pinyin": "xiàozhǎng",
+        "pinyin_numeric": "xiao4zhang3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "(college, university) president; headmaster"
+    },
+    {
+        "no": 901,
+        "word": "鞋",
+        "traditional": "鞋",
+        "pinyin": "xié",
+        "pinyin_numeric": "xie2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "shoe"
+    },
+    {
+        "no": 902,
+        "word": "心里",
+        "traditional": "心裡",
+        "pinyin": "xīnlǐ",
+        "pinyin_numeric": "xin1li3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "chest; heart; mind"
+    },
+    {
+        "no": 903,
+        "word": "新年",
+        "traditional": "新年",
+        "pinyin": "xīnnián",
+        "pinyin_numeric": "xin1nian2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "New Year"
+    },
+    {
+        "no": 904,
+        "word": "新闻",
+        "traditional": "新聞",
+        "pinyin": "xīnwén",
+        "pinyin_numeric": "xin1wen2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "news"
+    },
+    {
+        "no": 905,
+        "word": "新鲜",
+        "traditional": "新鮮",
+        "pinyin": "xīnxiān",
+        "pinyin_numeric": "xin1xian1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "fresh (experience, food etc); freshness; novel; uncommon"
+    },
+    {
+        "no": 906,
+        "word": "信",
+        "traditional": "信",
+        "pinyin": "xìn",
+        "pinyin_numeric": "xin4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "letter; mail; to trust; to believe; to profess faith in; truthful; confidence; trust; at will; at random"
+    },
+    {
+        "no": 907,
+        "word": "信用卡",
+        "traditional": "信用卡",
+        "pinyin": "xìnyòngkǎ",
+        "pinyin_numeric": "xin4yong4ka3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "credit card"
+    },
+    {
+        "no": 908,
+        "word": "行",
+        "traditional": "行",
+        "pinyin": "xíng",
+        "pinyin_numeric": "xing2",
+        "pos": "v,a",
+        "band": "HSK3",
+        "meaning_en": "row; line; commercial firm; line of business; profession; to rank (first, second etc) among one's siblings (by age); (in data tables) row; (Tw) column"
+    },
+    {
+        "no": 909,
+        "word": "行李",
+        "traditional": "行李",
+        "pinyin": "xíngli",
+        "pinyin_numeric": "xing2li",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "luggage"
+    },
+    {
+        "no": 910,
+        "word": "兴趣",
+        "traditional": "興趣",
+        "pinyin": "xìngqù",
+        "pinyin_numeric": "xing4qu4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "interest (desire to know about sth); interest (thing in which one is interested); hobby"
+    },
+    {
+        "no": 911,
+        "word": "休假",
+        "traditional": "休假",
+        "pinyin": "xiūjià",
+        "pinyin_numeric": "xiu1jia4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to go on vacation; to have a holiday; to take leave"
+    },
+    {
+        "no": 912,
+        "word": "需要",
+        "traditional": "需要",
+        "pinyin": "xūyào",
+        "pinyin_numeric": "xu1yao4",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to need; to want; to demand; to require; needs"
+    },
+    {
+        "no": 913,
+        "word": "选",
+        "traditional": "選",
+        "pinyin": "xuǎn",
+        "pinyin_numeric": "xuan3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to choose; to pick; to select; to elect"
+    },
+    {
+        "no": 914,
+        "word": "选择",
+        "traditional": "選擇",
+        "pinyin": "xuǎnzé",
+        "pinyin_numeric": "xuan3ze2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to select; to pick; choice; option; alternative"
+    },
+    {
+        "no": 915,
+        "word": "学期",
+        "traditional": "學期",
+        "pinyin": "xuéqī",
+        "pinyin_numeric": "xue2qi1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "term; semester"
+    },
+    {
+        "no": 916,
+        "word": "牙",
+        "traditional": "牙",
+        "pinyin": "yá",
+        "pinyin_numeric": "ya2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "tooth; ivory"
+    },
+    {
+        "no": 917,
+        "word": "牙刷",
+        "traditional": "牙刷",
+        "pinyin": "yáshuā",
+        "pinyin_numeric": "ya2shua1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "toothbrush"
+    },
+    {
+        "no": 918,
+        "word": "羊",
+        "traditional": "羊",
+        "pinyin": "yáng",
+        "pinyin_numeric": "yang2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Yang"
+    },
+    {
+        "no": 919,
+        "word": "养",
+        "traditional": "養",
+        "pinyin": "yǎng",
+        "pinyin_numeric": "yang3",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to raise (animals); to bring up (children); to keep (pets); to support; to give birth"
+    },
+    {
+        "no": 920,
+        "word": "要求",
+        "traditional": "要求",
+        "pinyin": "yāoqiú",
+        "pinyin_numeric": "yao1qiu2",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "to request; to require; requirement; to stake a claim; to ask; to demand"
+    },
+    {
+        "no": 921,
+        "word": "页",
+        "traditional": "頁",
+        "pinyin": "yè",
+        "pinyin_numeric": "ye4",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "head"
+    },
+    {
+        "no": 922,
+        "word": "一般",
+        "traditional": "一般",
+        "pinyin": "yìbān",
+        "pinyin_numeric": "yi4ban1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "same; ordinary; so-so; common; general; generally; in general"
+    },
+    {
+        "no": 923,
+        "word": "一边",
+        "traditional": "一邊",
+        "pinyin": "yìbiān",
+        "pinyin_numeric": "yi4bian1",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "one side; either side; on the one hand; on the other hand; doing while"
+    },
+    {
+        "no": 924,
+        "word": "一定",
+        "traditional": "一定",
+        "pinyin": "yídìng",
+        "pinyin_numeric": "yi2ding4",
+        "pos": "a,d",
+        "band": "HSK3",
+        "meaning_en": "surely; certainly; necessarily; fixed; a certain (extent etc); given; particular; must"
+    },
+    {
+        "no": 925,
+        "word": "一共",
+        "traditional": "一共",
+        "pinyin": "yígòng",
+        "pinyin_numeric": "yi2gong4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "altogether"
+    },
+    {
+        "no": 926,
+        "word": "一块儿",
+        "traditional": "一塊兒",
+        "pinyin": "yíkuàir",
+        "pinyin_numeric": "yi2kuair4",
+        "pos": "n,d",
+        "band": "HSK3",
+        "meaning_en": "erhua variant of 一块; a piece; a chunk; (coll.) one yuan; one dollar"
+    },
+    {
+        "no": 927,
+        "word": "一样",
+        "traditional": "一樣",
+        "pinyin": "yíyàng",
+        "pinyin_numeric": "yi2yang4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "same; like; equal to; the same as; just like"
+    },
+    {
+        "no": 928,
+        "word": "一直",
+        "traditional": "一直",
+        "pinyin": "yìzhí",
+        "pinyin_numeric": "yi4zhi2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "straight (in a straight line); continuously; always; all the way through"
+    },
+    {
+        "no": 929,
+        "word": "以后",
+        "traditional": "以後",
+        "pinyin": "yǐhòu",
+        "pinyin_numeric": "yi3hou4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "after; later; afterwards; following; later on; in the future"
+    },
+    {
+        "no": 930,
+        "word": "以前",
+        "traditional": "以前",
+        "pinyin": "yǐqián",
+        "pinyin_numeric": "yi3qian2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "before; formerly; previous; ago"
+    },
+    {
+        "no": 931,
+        "word": "以上",
+        "traditional": "以上",
+        "pinyin": "yǐshàng",
+        "pinyin_numeric": "yi3shang4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "that level or higher; that amount or more; the above-mentioned; (used to indicate that one has completed one's remarks) That is all."
+    },
+    {
+        "no": 932,
+        "word": "以外",
+        "traditional": "以外",
+        "pinyin": "yǐwài",
+        "pinyin_numeric": "yi3wai4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "apart from; other than; except for; external; outside of; on the other side of; beyond"
+    },
+    {
+        "no": 933,
+        "word": "以为",
+        "traditional": "以為",
+        "pinyin": "yǐwéi",
+        "pinyin_numeric": "yi3wei2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to think (i.e. to take it to be true that ...) (Usually there is an implication that the notion is mistaken – except when expressing one's own current opinion.)"
+    },
+    {
+        "no": 934,
+        "word": "以下",
+        "traditional": "以下",
+        "pinyin": "yǐxià",
+        "pinyin_numeric": "yi3xia4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "that level or lower; that amount or less; the following"
+    },
+    {
+        "no": 935,
+        "word": "音乐",
+        "traditional": "音樂",
+        "pinyin": "yīnyuè",
+        "pinyin_numeric": "yin1yue4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "music"
+    },
+    {
+        "no": 936,
+        "word": "银行",
+        "traditional": "銀行",
+        "pinyin": "yínháng",
+        "pinyin_numeric": "yin2hang2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "bank"
+    },
+    {
+        "no": 937,
+        "word": "银行卡",
+        "traditional": "銀行卡",
+        "pinyin": "yínhángkǎ",
+        "pinyin_numeric": "yin2hang2ka3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "bank card; ATM card"
+    },
+    {
+        "no": 938,
+        "word": "饮料",
+        "traditional": "飲料",
+        "pinyin": "yǐnliào",
+        "pinyin_numeric": "yin3liao4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "drink; beverage"
+    },
+    {
+        "no": 939,
+        "word": "应该",
+        "traditional": "應該",
+        "pinyin": "yīnggāi",
+        "pinyin_numeric": "ying1gai1",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "ought to; should; must"
+    },
+    {
+        "no": 940,
+        "word": "影响",
+        "traditional": "影響",
+        "pinyin": "yǐngxiǎng",
+        "pinyin_numeric": "ying3xiang3",
+        "pos": "v,n",
+        "band": "HSK3",
+        "meaning_en": "influence; effect; to influence; to affect (usually adversely); to disturb"
+    },
+    {
+        "no": 941,
+        "word": "用",
+        "traditional": "用",
+        "pinyin": "yòng",
+        "pinyin_numeric": "yong4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to use; to employ; to have to; to eat or drink; expense or outlay; usefulness; hence; therefore"
+    },
+    {
+        "no": 942,
+        "word": "邮件",
+        "traditional": "郵件",
+        "pinyin": "yóujiàn",
+        "pinyin_numeric": "you2jian4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "mail; post; email"
+    },
+    {
+        "no": 943,
+        "word": "邮箱",
+        "traditional": "郵箱",
+        "pinyin": "yóuxiāng",
+        "pinyin_numeric": "you2xiang1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "mailbox; post office box; email; email inbox"
+    },
+    {
+        "no": 944,
+        "word": "游客",
+        "traditional": "遊客",
+        "pinyin": "yóukè",
+        "pinyin_numeric": "you2ke4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "traveler; tourist; (online gaming) guest player"
+    },
+    {
+        "no": 945,
+        "word": "游戏",
+        "traditional": "遊戲",
+        "pinyin": "yóuxì",
+        "pinyin_numeric": "you2xi4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "game; to play"
+    },
+    {
+        "no": 946,
+        "word": "有关",
+        "traditional": "有關",
+        "pinyin": "yǒuguān",
+        "pinyin_numeric": "you3guan1",
+        "pos": "v,p",
+        "band": "HSK3",
+        "meaning_en": "to have sth to do with; to relate to; related to; to concern; concerning"
+    },
+    {
+        "no": 947,
+        "word": "有名",
+        "traditional": "有名",
+        "pinyin": "yǒumíng",
+        "pinyin_numeric": "you3ming2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "famous; well-known"
+    },
+    {
+        "no": 948,
+        "word": "有用",
+        "traditional": "有用",
+        "pinyin": "yǒuyòng",
+        "pinyin_numeric": "you3yong4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "useful"
+    },
+    {
+        "no": 949,
+        "word": "又",
+        "traditional": "又",
+        "pinyin": "yòu",
+        "pinyin_numeric": "you4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "(once) again; also; both... and...; and yet; (used for emphasis) anyway"
+    },
+    {
+        "no": 950,
+        "word": "羽毛球",
+        "traditional": "羽毛球",
+        "pinyin": "yǔmáoqiú",
+        "pinyin_numeric": "yu3mao2qiu2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "shuttlecock; badminton"
+    },
+    {
+        "no": 951,
+        "word": "雨衣",
+        "traditional": "雨衣",
+        "pinyin": "yǔyī",
+        "pinyin_numeric": "yu3yi1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "raincoat"
+    },
+    {
+        "no": 952,
+        "word": "语言",
+        "traditional": "語言",
+        "pinyin": "yǔyán",
+        "pinyin_numeric": "yu3yan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "language"
+    },
+    {
+        "no": 953,
+        "word": "遇到",
+        "traditional": "遇到",
+        "pinyin": "yùdào",
+        "pinyin_numeric": "yu4dao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to meet; to run into; to come across"
+    },
+    {
+        "no": 954,
+        "word": "遇见",
+        "traditional": "遇見",
+        "pinyin": "yùjiàn",
+        "pinyin_numeric": "yu4jian4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to meet"
+    },
+    {
+        "no": 955,
+        "word": "园",
+        "traditional": "園",
+        "pinyin": "yuán",
+        "pinyin_numeric": "yuan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "surname Yuan"
+    },
+    {
+        "no": 956,
+        "word": "员",
+        "traditional": "員",
+        "pinyin": "yuán",
+        "pinyin_numeric": "yuan2",
+        "pos": "k",
+        "band": "HSK3",
+        "meaning_en": "person; employee; member"
+    },
+    {
+        "no": 957,
+        "word": "愿意",
+        "traditional": "願意",
+        "pinyin": "yuànyì",
+        "pinyin_numeric": "yuan4yi4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to wish; to want; ready; willing (to do sth)"
+    },
+    {
+        "no": 958,
+        "word": "月亮",
+        "traditional": "月亮",
+        "pinyin": "yuèliang",
+        "pinyin_numeric": "yue4liang",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the moon"
+    },
+    {
+        "no": 959,
+        "word": "越",
+        "traditional": "越",
+        "pinyin": "yuè",
+        "pinyin_numeric": "yue4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "generic word for peoples or states of south China or south Asia at different historical periods; abbr. for Vietnam 越南"
+    },
+    {
+        "no": 960,
+        "word": "运动会",
+        "traditional": "運動會",
+        "pinyin": "yùndònghuì",
+        "pinyin_numeric": "yun4dong4hui4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "sports competition"
+    },
+    {
+        "no": 961,
+        "word": "运动员",
+        "traditional": "運動員",
+        "pinyin": "yùndòngyuán",
+        "pinyin_numeric": "yun4dong4yuan2",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "athlete"
+    },
+    {
+        "no": 962,
+        "word": "咱们",
+        "traditional": "咱們",
+        "pinyin": "zánmen",
+        "pinyin_numeric": "zan2men",
+        "pos": "r",
+        "band": "HSK3",
+        "meaning_en": "we or us (including both the speaker and the person(s) spoken to); (dialect) I or me; (dialect) (in a coaxing or familiar way) you; also pr. [zá men]"
+    },
+    {
+        "no": 963,
+        "word": "脏",
+        "traditional": "臟",
+        "pinyin": "zāng",
+        "pinyin_numeric": "zang1",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "viscera; (anatomy) organ"
+    },
+    {
+        "no": 964,
+        "word": "怎么办",
+        "traditional": "怎麼辦",
+        "pinyin": "zěnme bàn",
+        "pinyin_numeric": "zen3meban4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "what's to be done"
+    },
+    {
+        "no": 965,
+        "word": "怎样",
+        "traditional": "怎樣",
+        "pinyin": "zěnyàng",
+        "pinyin_numeric": "zen3yang4",
+        "pos": "r",
+        "band": "HSK3",
+        "meaning_en": "how; what kind"
+    },
+    {
+        "no": 966,
+        "word": "站2",
+        "traditional": "站",
+        "pinyin": "zhàn",
+        "pinyin_numeric": "zhan4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "station; to stand; to halt; to stop; branch of a company or organization; website"
+    },
+    {
+        "no": 967,
+        "word": "张",
+        "traditional": "張",
+        "pinyin": "zhāng",
+        "pinyin_numeric": "zhang1",
+        "pos": "v,q",
+        "band": "HSK3",
+        "meaning_en": "surname Zhang"
+    },
+    {
+        "no": 968,
+        "word": "长",
+        "traditional": "長",
+        "pinyin": "zhǎng",
+        "pinyin_numeric": "zhang3",
+        "pos": "v,k",
+        "band": "HSK3",
+        "meaning_en": "length; long; forever; always; constantly"
+    },
+    {
+        "no": 969,
+        "word": "着急",
+        "traditional": "著急",
+        "pinyin": "zháojí",
+        "pinyin_numeric": "zhao2ji2",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "to worry; to feel anxious; to feel a sense of urgency; to be in a hurry; Taiwan pr. [zhāo jí]"
+    },
+    {
+        "no": 970,
+        "word": "照",
+        "traditional": "炤",
+        "pinyin": "zhào",
+        "pinyin_numeric": "zhao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "variant of 照; to shine; to illuminate"
+    },
+    {
+        "no": 971,
+        "word": "照顾",
+        "traditional": "照顧",
+        "pinyin": "zhàogù",
+        "pinyin_numeric": "zhao4gu4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to take care of; to show consideration; to attend to; to look after"
+    },
+    {
+        "no": 972,
+        "word": "照片",
+        "traditional": "照片",
+        "pinyin": "zhàopiàn",
+        "pinyin_numeric": "zhao4pian4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "photograph; picture"
+    },
+    {
+        "no": 973,
+        "word": "照相",
+        "traditional": "照相",
+        "pinyin": "zhàoxiàng",
+        "pinyin_numeric": "zhao4xiang4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to take a photograph"
+    },
+    {
+        "no": 974,
+        "word": "直到",
+        "traditional": "直到",
+        "pinyin": "zhídào",
+        "pinyin_numeric": "zhi2dao4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "until"
+    },
+    {
+        "no": 975,
+        "word": "只",
+        "traditional": "只",
+        "pinyin": "zhǐ",
+        "pinyin_numeric": "zhi3",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "only; merely; just; but"
+    },
+    {
+        "no": 976,
+        "word": "只能",
+        "traditional": "只能",
+        "pinyin": "zhǐ néng",
+        "pinyin_numeric": "zhi3neng2",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "can only; obliged to do sth; to have no other choice"
+    },
+    {
+        "no": 977,
+        "word": "只是",
+        "traditional": "只是",
+        "pinyin": "zhǐshì",
+        "pinyin_numeric": "zhi3shi4",
+        "pos": "d,c",
+        "band": "HSK3",
+        "meaning_en": "merely; only; just; nothing but; simply; but; however"
+    },
+    {
+        "no": 978,
+        "word": "只要",
+        "traditional": "只要",
+        "pinyin": "zhǐyào",
+        "pinyin_numeric": "zhi3yao4",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "if only; so long as"
+    },
+    {
+        "no": 979,
+        "word": "只有",
+        "traditional": "只有",
+        "pinyin": "zhǐyǒu",
+        "pinyin_numeric": "zhi3you3",
+        "pos": "c",
+        "band": "HSK3",
+        "meaning_en": "only have ...; there is only ...; (used in combination with 才) it is only if one ... (that one can ...) (Example: 只有通过治疗才能痊愈 \"the only way to cure it is with therapy\"); it is only ... (who ...) (Example: 要 \"only men would have such a requirement\"); (used to indicate that one has no alternative) one can only (do a certain thing) (Example: 服 \"the only thing you can do is give in\")"
+    },
+    {
+        "no": 980,
+        "word": "纸",
+        "traditional": "帋",
+        "pinyin": "zhǐ",
+        "pinyin_numeric": "zhi3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "variant of 纸"
+    },
+    {
+        "no": 981,
+        "word": "中",
+        "traditional": "中",
+        "pinyin": "zhōng",
+        "pinyin_numeric": "zhong1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "China; Chinese; surname Zhong"
+    },
+    {
+        "no": 982,
+        "word": "中间",
+        "traditional": "中間",
+        "pinyin": "zhōngjiān",
+        "pinyin_numeric": "zhong1jian1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "the middle; the inside; in the middle; within; between; among; during; in the meantime"
+    },
+    {
+        "no": 983,
+        "word": "终于",
+        "traditional": "終於",
+        "pinyin": "zhōngyú",
+        "pinyin_numeric": "zhong1yu2",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "at last; in the end; finally; eventually"
+    },
+    {
+        "no": 984,
+        "word": "种",
+        "traditional": "種",
+        "pinyin": "zhǒng",
+        "pinyin_numeric": "zhong3",
+        "pos": "q",
+        "band": "HSK3",
+        "meaning_en": "seed; species; kind; type; classifier for types, kinds, sorts"
+    },
+    {
+        "no": 985,
+        "word": "重要",
+        "traditional": "重要",
+        "pinyin": "zhòngyào",
+        "pinyin_numeric": "zhong4yao4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "important; significant; major"
+    },
+    {
+        "no": 986,
+        "word": "周末",
+        "traditional": "週末",
+        "pinyin": "zhōumò",
+        "pinyin_numeric": "zhou1mo4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "weekend"
+    },
+    {
+        "no": 987,
+        "word": "主要",
+        "traditional": "主要",
+        "pinyin": "zhǔyào",
+        "pinyin_numeric": "zhu3yao4",
+        "pos": "a",
+        "band": "HSK3",
+        "meaning_en": "main; principal; major; primary"
+    },
+    {
+        "no": 988,
+        "word": "住院",
+        "traditional": "住院",
+        "pinyin": "zhùyuàn",
+        "pinyin_numeric": "zhu4yuan4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to be in hospital; to be hospitalized"
+    },
+    {
+        "no": 989,
+        "word": "注意",
+        "traditional": "注意",
+        "pinyin": "zhùyì",
+        "pinyin_numeric": "zhu4yi4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to take note of; to pay attention to"
+    },
+    {
+        "no": 990,
+        "word": "子",
+        "traditional": "子",
+        "pinyin": "zi",
+        "pinyin_numeric": "zi",
+        "pos": "k",
+        "band": "HSK3",
+        "meaning_en": "son; child; seed; egg; small thing; 1st earthly branch: 11 p.m.-1 a.m., midnight, 11th solar month (7th December to 5th January), year of the Rat; Viscount, fourth of five orders of nobility 位; ancient Chinese compass point: 0° (north); subsidiary; subordinate; sub-"
+    },
+    {
+        "no": 991,
+        "word": "自行车",
+        "traditional": "自行車",
+        "pinyin": "zìxíngchē",
+        "pinyin_numeric": "zi4xing2che1",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "bicycle; bike"
+    },
+    {
+        "no": 992,
+        "word": "字典",
+        "traditional": "字典",
+        "pinyin": "zìdiǎn",
+        "pinyin_numeric": "zi4dian3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "Chinese character dictionary (containing entries for single characters, contrasted with a 词典, which has entries for words of one or more characters); (coll.) dictionary"
+    },
+    {
+        "no": 993,
+        "word": "总",
+        "traditional": "總",
+        "pinyin": "zǒng",
+        "pinyin_numeric": "zong3",
+        "pos": "v,a,d",
+        "band": "HSK3",
+        "meaning_en": "general; overall; to sum up; in every case; always; invariably; anyway; after all; eventually; sooner or later; surely; (after a person's name) abbr. for 总经理 or 总编 etc"
+    },
+    {
+        "no": 994,
+        "word": "总是",
+        "traditional": "總是",
+        "pinyin": "zǒngshì",
+        "pinyin_numeric": "zong3shi4",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "always"
+    },
+    {
+        "no": 995,
+        "word": "嘴",
+        "traditional": "嘴",
+        "pinyin": "zuǐ",
+        "pinyin_numeric": "zui3",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "mouth; beak; nozzle; spout (of teapot etc)"
+    },
+    {
+        "no": 996,
+        "word": "最好",
+        "traditional": "最好",
+        "pinyin": "zuìhǎo",
+        "pinyin_numeric": "zui4hao3",
+        "pos": "d",
+        "band": "HSK3",
+        "meaning_en": "best; (you) had better (do what we suggest)"
+    },
+    {
+        "no": 997,
+        "word": "最后",
+        "traditional": "最後",
+        "pinyin": "zuìhòu",
+        "pinyin_numeric": "zui4hou4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "final; last; finally; ultimate"
+    },
+    {
+        "no": 998,
+        "word": "最近",
+        "traditional": "最近",
+        "pinyin": "zuìjìn",
+        "pinyin_numeric": "zui4jin4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "recently; soon; nearest"
+    },
+    {
+        "no": 999,
+        "word": "作业",
+        "traditional": "作業",
+        "pinyin": "zuòyè",
+        "pinyin_numeric": "zuo4ye4",
+        "pos": "n",
+        "band": "HSK3",
+        "meaning_en": "school assignment; homework; work; task; operation; to operate"
+    },
+    {
+        "no": 1000,
+        "word": "做客",
+        "traditional": "做客",
+        "pinyin": "zuòkè",
+        "pinyin_numeric": "zuo4ke4",
+        "pos": "v",
+        "band": "HSK3",
+        "meaning_en": "to be a guest or visitor"
+    }
+]
