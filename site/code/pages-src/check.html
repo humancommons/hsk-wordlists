@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check an HSK word list (CSV/JSON) · hsklist.com</title>
+<meta name="description" content="Free in-browser HSK CSV/JSON checker: counts, field completeness, version fingerprint, pinyin flags and a SHA-256 to match the manifest. Nothing uploaded.">
+<meta property="og:title" content="Check an HSK word list (CSV/JSON) · hsklist.com">
+<meta property="og:description" content="In-browser check for any HSK list file: counts, field completeness, version fingerprint, pinyin quality flags, SHA-256 against the published manifest.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.hsklist.com/check">
+<meta property="og:site_name" content="hsklist.com">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://www.hsklist.com/og-image.png">
+<meta property="og:image:alt" content="hsklist.com — HSK 3.0 word lists open dataset (November 2025 exam syllabus)">
+<meta name="twitter:image" content="https://www.hsklist.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1a5a7a">
+<link rel="canonical" href="https://www.hsklist.com/check">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<main class="wrap">
+<style>#drop{display:block;border:2px dashed var(--line);border-radius:12px;padding:26px 16px;text-align:center;cursor:pointer;background:var(--card)}#drop:focus-within{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}#drop.over{border-color:var(--accent);background:#f2f7fa}#drop input[type=file]{position:absolute;left:-9999px;top:0;width:1px;height:1px;opacity:0;pointer-events:none}#rep h2{margin:2px 0 6px}#rep table{width:100%;font-size:13.5px}#rep th,#rep td{padding:6px 8px;text-align:left}#rep .fr{text-align:right}#rep dl{margin:6px 0}#rep dt{font-weight:600;margin-top:8px}#rep dd{margin:2px 0 0 0;color:var(--muted)}</style>
+<header><nav class="badge" aria-label="Site"><a href="index.html">&larr; hsklist.com</a></nav><h1>Check an HSK word-list file</h1>
+<p class="sub">Drop a CSV or JSON of any HSK list — yours, ours, or one from the internet. It reads the file in this page and reports counts, field completeness, which version it most likely follows, pinyin quality flags, and a SHA-256 fingerprint you can compare with our published manifest. <b>Runs entirely in your browser — nothing you enter is sent or stored.</b></p></header>
+
+<div style="margin:18px 0 6px"><label id="drop" for="fin"><b>Choose a file</b> or drag it here<div class="muted" style="font-size:13px;margin-top:4px">.csv · .json · up to a few MB</div><input type="file" id="fin" accept=".csv,.json,.txt,text/csv,application/json"></label></div>
+
+<div class="card" id="rep" hidden></div>
+
+<div class="card">
+<h2 style="margin-top:0">What it looks at</h2>
+<dl class="muted" style="margin:0">
+<dt style="color:var(--fg)">Structure</dt><dd>Format parses; header columns recognized; row count; distinct headwords.</dd>
+<dt style="color:var(--fg)">Completeness</dt><dd>Rows missing pinyin, traditional form, POS or an English gloss; non-Han headwords.</dd>
+<dt style="color:var(--fg)">Version fingerprint</dt><dd>Per-level counts when a level column exists (150 ≈ HSK 2.0 · ≈500 ≈ 2021 standard · 300 ≈ November 2025 exam syllabus), plus words that exist only in the 2025 list.</dd>
+<dt style="color:var(--fg)">Pinyin quality</dt><dd>Tone-digit style entries (like ai4) and pinyin syllables outnumbering the characters.</dd>
+<dt style="color:var(--fg)">SQLite self-check</dt><dd>Got our <code>hsklist.sqlite</code>? After downloading, run <code>sqlite3 hsklist.sqlite "PRAGMA integrity_check"</code> - it should print <code>ok</code>.</dd> <dt style="color:var(--fg)">SHA-256</dt><dd>A fingerprint of the exact bytes. If it matches one of <a href="/files/manifest.json">the manifest&#39;s published files</a>, your download is byte-identical to ours.</dd>
+</dl>
+<p class="muted" style="margin-bottom:0">A file without a level column and without recognizable totals cannot be dated confidently — the checker says so instead of guessing. See <a href="/trust/">verification &amp; methodology</a>.</p>
+</div>
+
+<div class="note">Not an official HSK site. This tool is a sanity aid for choosing and verifying study data; confirm your exam version with your test center.</div>
+
+<footer>
+<span class="meta">Based on the November 2025 HSK exam syllabus · source: chinesetest.cn · licenses: CC BY-SA 4.0 (glosses) &amp; CC BY 2.0 (examples) · free to cite with attribution.</span><br>
+<a href="index.html">All lists</a> · <a href="trust.html">Verification &amp; methodology</a> · <a href="dedupe.html">Deck dedupe tool</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
+</footer>
+</main>
+<script>
+(function(){'use strict';
+var A25=['\u626b\u7801','\u5916\u5356','\u6253\u8f66']; /* three words added in the 2025 exam list, absent from 2.0 / 2021 */
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function splitLine(L){var o=[],c='',q=false;for(var i=0;i<L.length;i++){var ch=L.charAt(i);if(q){if(ch==='"'){if(L.charAt(i+1)==='"'){c+='"';i++}else q=false}else c+=ch}else{if(ch==='"')q=true;else if(ch===','){o.push(c);c=''}else c+=ch}}o.push(c);return o}
+function parseCSV(text){if(text.charCodeAt(0)===0xFEFF)text=text.slice(1);var ls=text.split(/\r\n|\n|\r/),hdr=null,rows=[];
+for(var i=0;i<ls.length;i++){var L=ls[i];if(L===''||L.charAt(0)==='#')continue;var f=splitLine(L);if(!hdr){hdr=f.map(function(x){return x.toLowerCase().trim()});continue}rows.push(f)}return{header:hdr||[],rows:rows}}
+function idx(hdr,cands){for(var j=0;j<cands.length;j++){var k=hdr.indexOf(cands[j]);if(k>=0)return k}for(var i=0;i<hdr.length;i++)for(var c=0;c<cands.length;c++)if(hdr[i].indexOf(cands[c])>=0)return i;return -1}
+function hanN(s){var m=String(s).match(/[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/g);return m?m.length:0}
+function analyze(name,rows,hdr){
+ var iw=idx(hdr,['word','headword','simplified','hanzi','\u7b80\u4f53']);
+ var ip=idx(hdr,['pinyin','pronunciation']);
+ var ie=idx(hdr,['english','meaning','gloss','definition','translation']);
+ var il=idx(hdr,['level','hsk','band']);
+ var it=idx(hdr,['traditional','trad','\u7e41\u4f53']);
+ var ipz=idx(hdr,['pos','part of speech','part_of_speech']);
+ var noPy=0,noEn=0,noTrad=0,noPos=0,nonHan=0,digit=0,tokGt=0,lv={},uniq={},n=0;
+ var words={};
+ for(var i=0;i<rows.length;i++){var r=rows[i];if(!r||!r.length||!(String(r[iw]||'').trim()))continue;n++;
+  var w=String(r[iw]).trim();uniq[w]=1;words[w]=1;
+  var py=ip>=0?String(r[ip]||'').trim():'';var en=ie>=0?String(r[ie]||'').trim():'';
+  if(!py)noPy++;else{if(/\d/.test(py))digit++;var toks=py.split(/\s+/).filter(function(x){return /[a-z]/i.test(x)}).length;if(hanN(w)>0&&toks>hanN(w))tokGt++}
+  if(!en)noEn++;
+  if(it>=0&&String(r[it]||'').trim()==='')noTrad++;
+  if(ipz>=0&&String(r[ipz]||'').trim()==='')noPos++;
+  if(hanN(w)===0)nonHan++;
+  if(il>=0){var m=String(r[il]).match(/\d+/);if(m){var l=parseInt(m[0],10);lv[l]=(lv[l]||0)+1}}
+ }
+ var distinct=Object.keys(uniq).length;
+ var anc=A25.map(function(a){return{w:a,present:!!words[a]}});
+ var total25=0;for(var k in lv)total25+=lv[k];
+ var v=[];
+ if(lv[1]!=null&&total25>=120){var c1=lv[1];
+  if(c1<=200)v.push('Level 1 has <b>'+c1+'</b> words — consistent with the old <b>HSK 2.0</b> (150), not the 2025 exam.');
+  else if(c1>=280&&c1<=320)v.push('Level 1 has <b>'+c1+'</b> words — matches the <b>November 2025 exam syllabus</b> (300).');
+  else if(c1>=450&&c1<=560)v.push('Level 1 has <b>'+c1+'</b> words — matches the <b>2021 standard</b> (~500), the teaching framework, not the 2025 exam.');
+  else v.push('Level 1 has <b>'+c1+'</b> words — does not match a known list (150 / 300 / ~500). Check the source.');
+ }
+ var nYes=0;for(var a=0;a<anc.length;a++)if(anc[a].present)nYes++;
+ if(n>=120){
+ if(nYes===anc.length)v.push('All three 2025-marker words tested are <b>present</b> — points to the November 2025 exam list.');
+ else if(nYes===0)v.push('None of the 2025-marker words appear — probably <b>not</b> the November 2025 exam list (they are HSK 3–4 there).');
+ else v.push(nYes+' of 3 2025-marker words appear — partial match; a level column would settle it.');
+ }
+ if(lv[1]==null&&distinct>0){if(distinct>=10800&&distinct<=11300)v.push(distinct.toLocaleString('en-US')+' distinct headwords — a full HSK 3.0 range file (2021 ≈ 11,092 · 2025 ≈ 11,000); without a level column the version cannot be pinned further from counts alone.');
+  else if(distinct<620)v.push(distinct+' distinct headwords — a partial list (one level or a starter set).')}
+ if(!v.length)v.push('Too small, or no level column — cannot date the list confidently; '+distinct.toLocaleString('en-US')+' distinct headwords parsed.');
+ return{n:n,distinct:distinct,noPy:noPy,noEn:noEn,noTrad:noTrad,noPos:noPos,nonHan:nonHan,digit:digit,tokGt:tokGt,lv:lv,total:total25,anc:anc,verdict:v,cols:{word:iw>=0,pinyin:ip>=0,english:ie>=0,level:il>=0,traditional:it>=0,pos:ipz>=0}};
+}
+function fmt(s,a,sha){
+ var h='';
+ h+='<h2>Report — '+esc(s.name)+'</h2>';
+ h+='<p class="muted" style="margin-top:0">Format: <b>'+esc(s.fmt)+'</b> · parsed <b>'+a.n.toLocaleString('en-US')+'</b> rows · <b>'+a.distinct.toLocaleString('en-US')+'</b> distinct headwords.</p>';
+ h+='<div class="scroll"><table><tbody>';
+ var lvk=Object.keys(a.lv).map(Number).sort(function(x,y){return x-y});
+ h+='<tr><td>Level counts'+(lvk.length?'':' <span class="muted">(no level column)</span>')+'</td><td class="fr">';
+ if(lvk.length){var parts=[];for(var i=0;i<lvk.length;i++)parts.push('HSK '+lvk[i]+': '+a.lv[lvk[i]].toLocaleString('en-US'));h+=parts.join(' · ')+'</td></tr><tr><td>Total with level</td><td class="fr">'+a.total.toLocaleString('en-US')+'</td></tr>'}else{h+='—</td></tr>'}
+ h+='<tr><td>Missing pinyin</td><td class="fr">'+a.noPy+'</td></tr>';
+ h+='<tr><td>Missing English</td><td class="fr">'+a.noEn+'</td></tr>';
+ h+='<tr><td>Missing traditional</td><td class="fr">'+(a.cols.traditional?a.noTrad:'no column')+'</td></tr>';
+ h+='<tr><td>Missing POS</td><td class="fr">'+(a.cols.pos?a.noPos:'no column')+'</td></tr>';
+ h+='<tr><td>Headword not Hanzi</td><td class="fr">'+a.nonHan+'</td></tr>';
+ h+='<tr><td>Pinyin with tone digits (ai4)</td><td class="fr">'+a.digit+'</td></tr>';
+ h+='<tr><td>Pinyin syllables &gt; characters</td><td class="fr">'+a.tokGt+'</td></tr>';
+ var anc=[];for(var j=0;j<a.anc.length;j++)anc.push((a.anc[j].present?'✔ ':'✘ ')+esc(a.anc[j].w));
+ h+='<tr><td>2025-marker words</td><td>'+anc.join(' &nbsp;')+'</td></tr>';
+ if(sha)h+='<tr><td>SHA-256 of file bytes</td><td style="font-family:monospace;font-size:12px;word-break:break-all">'+esc(sha)+'</td></tr>';
+ h+='</tbody></table></div>';
+ if(a.verdict.length){h+='<p style="margin:12px 0 2px"><b>Read:</b></p><ul class="muted" style="margin:4px 0 0;padding-left:20px;line-height:1.7">';for(var k=0;k<a.verdict.length;k++)h+='<li>'+a.verdict[k]+'</li>';h+='</ul>'}
+ if(s.manifest)h+='<p class="muted" style="margin-top:10px">'+s.manifest+'</p>';
+ return h;
+}
+function runText(name,text){
+ var rep=document.getElementById('rep'),s={name:name,fmt:'—',manifest:''},a;
+ try{
+  var t=text.trim();
+  if(/\.json$/i.test(name)||t.charAt(0)==='['||t.charAt(0)==='{'){s.fmt='JSON';var j=JSON.parse(t);var arr=Array.isArray(j)?j:(j.data||[]);if(!Array.isArray(arr))throw new Error('JSON is not an array of entries');
+   var hdr=[],seen={};for(var i=0;i<Math.min(arr.length,50);i++){if(arr[i]&&typeof arr[i]==='object')for(var key in arr[i])if(!seen[key]){seen[key]=1;hdr.push(key.toLowerCase())}}
+   var rows=arr.map(function(o){return hdr.map(function(hh){return o&&o[hh]!=null?String(o[hh]):''})});
+   a=analyze(name,rows,hdr);
+  }else{s.fmt='CSV';var p=parseCSV(text);if(!p.header.length)throw new Error('no header row found');a=analyze(name,p.rows,p.header)}
+ }catch(e){rep.hidden=false;rep.innerHTML='<h2>Report — '+esc(name)+'</h2><p class="note">Could not parse this file: '+esc(e.message)+'. It should be a CSV with a header row, or a JSON array of word objects.</p>';return{error:e.message}}
+ rep.hidden=false;rep.innerHTML=fmt(s,a,null);
+ return a;
+}
+function hexBuf(buf){return crypto.subtle.digest('SHA-256',buf).then(function(d){var b=new Uint8Array(d),o='';for(var i=0;i<b.length;i++)o+=('0'+b[i].toString(16)).slice(-2);return o})}
+function runBytes(name,buf){
+ var text=new TextDecoder('utf-8').decode(buf);
+ return hexBuf(buf).then(function(sha){
+  var rep=document.getElementById('rep'),s={name:name,fmt:'—',manifest:''},a,out;
+  try{var t=text.trim();
+   if(/\.json$/i.test(name)||t.charAt(0)==='['||t.charAt(0)==='{'){s.fmt='JSON';var j=JSON.parse(t);var arr=Array.isArray(j)?j:(j.data||[]);var hdr=[],seen={};for(var i=0;i<Math.min(arr.length,50);i++){if(arr[i]&&typeof arr[i]==='object')for(var key in arr[i])if(!seen[key]){seen[key]=1;hdr.push(key.toLowerCase())}}var rows=arr.map(function(o){return hdr.map(function(hh){return o&&o[hh]!=null?String(o[hh]):''})});a=analyze(name,rows,hdr)}
+   else{s.fmt='CSV';var p=parseCSV(text);a=analyze(name,p.rows,p.header)}
+  }catch(e){rep.hidden=false;rep.innerHTML='<h2>Report — '+esc(name)+'</h2><p class="note">Parsed SHA but could not read entries: '+esc(e.message)+'</p>';return{sha:sha,error:e.message}}
+  function done(){rep.hidden=false;rep.innerHTML=fmt(s,a,sha);return{sha:sha,a:a}}
+   return fetch('/files/manifest.json').then(function(r){return r.text()}).then(function(mt){
+   s.manifest=mt.indexOf(sha)>=0?'This fingerprint <b>matches a file published in our manifest</b> — your file is byte-identical to ours.':'Not one of our published files — the fingerprint above still lets you verify this copy against any other download of the same file.';
+   return done();
+  }).catch(function(){s.manifest='Fingerprint computed. (Open this page on hsklist.com to compare it against the manifest automatically.)';return done();});
+ });
+}
+window.HSKCHECK={runText:runText,runBytes:runBytes};
+var fin=document.getElementById('fin'),drop=document.getElementById('drop');
+function handle(f){if(!f)return;if(f.size>8*1024*1024){var rep=document.getElementById('rep');rep.hidden=false;rep.innerHTML='<p class="note">File is larger than 8 MB — the checker is meant for word-list files, not whole corpora.</p>';return}
+ var r=new FileReader();r.onload=function(){if(/\.(csv|txt)$/i.test(f.name))runText(f.name,String(r.result));else runBytes(f.name,new Uint8Array(r.result))};
+  if(/\.(csv|txt)$/i.test(f.name)){r.readAsText(f,'utf-8')}else{r.readAsArrayBuffer(f)}}
+fin.addEventListener('change',function(){handle(fin.files[0])});
+['dragover','dragenter'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add('over')})});
+['dragleave','drop'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove('over')})});
+drop.addEventListener('drop',function(e){if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0])handle(e.dataTransfer.files[0])});
+})();
+</script>
+</body>
+</html>

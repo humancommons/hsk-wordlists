@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSK deck dedupe & merge checker · hsklist.com</title>
+<meta name="description" content="Paste an HSK CSV/TSV: see which repeats are true duplicates (safe to remove) vs real polyphones/polysemes (keep). In-browser, nothing uploaded.">
+<link rel="canonical" href="https://www.hsklist.com/dedupe.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://www.hsklist.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="hsklist.com — HSK 3.0 word lists open dataset (November 2025 exam syllabus)">
+<meta name="twitter:image" content="https://www.hsklist.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1a5a7a">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/deck-ref.js" defer></script>
+<style>
+textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#ffffff;color:var(--fg);font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:#f6f8fa;border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px}
+.chip b{display:block;font-size:22px}
+.chip span{color:var(--muted);font-size:12px}
+.badge-keep{color:var(--green)} .badge-remove{color:#b4231d} .badge-merge{color:var(--amber)}
+.tabnav{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.tab{background:#f0f3f6;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px}
+.tab.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.row{margin:8px 0} .row label{color:var(--muted);font-size:14px;margin-right:8px}
+select{padding:8px;border-radius:8px;background:#ffffff;color:var(--fg);border:1px solid var(--line)}
+table.mini th,table.mini td{font-size:13px}
+.verdict{border-left:3px solid var(--accent);padding:10px 14px;background:#eef4f7;border-radius:0 8px 8px 0;font-size:14px}
+.hint{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <nav class="badge" aria-label="Site"><a href="index.html">&larr; hsklist.com</a></nav>
+  <h1>HSK deck dedupe &amp; merge checker</h1>
+  <p class="sub">Importing a new-version deck on top of an old one usually piles up duplicates. Paste your deck and we'll separate <b>true duplicates</b> (safe to remove) from <b>legitimate polyphones / polysemes</b> (keep both). Everything runs in your browser — <b>nothing is uploaded or stored</b>.</p>
+</header>
+
+<div class="card">
+  <h2 style="margin-top:0">Paste your deck</h2>
+  <p class="muted">CSV or TSV, with a header row if you have one. Recognised column names (EN or 中文): <code>word / 词 / simplified / hanzi</code>, <code>pinyin</code>, <code>level / 级别 / HSK</code>, <code>pos / part of speech</code>, <code>meaning / english / definition / 释义</code>. Columns you don't have are simply ignored.</p>
+   <textarea id="input" rows="9" spellcheck="false" placeholder="word,pinyin,level,pos,meaning&#10;爱,ài,HSK1,v,to love; to be fond of"></textarea>
+  <div class="btns">
+    <button class="btn btn-buy" id="go">Analyze</button>
+    <button class="btn btn-free" id="loadSample">Load a sample (with a true dupe + a polyphone + a polyseme)</button>
+    <label class="hint"><input type="checkbox" id="autod" checked> auto-detect delimiter</label>
+    <span class="badge" id="status"></span>
+  </div>
+</div>
+
+<div class="card" id="summary" hidden>
+  <h2 style="margin-top:0">Summary</h2>
+  <div class="chips" id="chips"></div>
+  <p class="hint" id="ambigNote" style="margin-top:10px"></p>
+  <p class="hint"><b>Known limit (honest):</b> English glosses in this dataset are stored per <b>headword</b>, not per reading — so for a polyphone like 中, the meaning shown may not match a specific reading (zhōng vs zhòng). Treat gloss-level differences on the same word as possible variants to review, not auto-dupes.</p>
+</div>
+
+<div class="card" id="result" hidden>
+  <h2 style="margin-top:0">What we found</h2>
+  <div class="tabnav">
+    <button class="tab on" data-tab="dupe">True duplicates <span id="tD">0</span></button>
+    <button class="tab" data-tab="poly">Polyphones (keep both) <span id="tP">0</span></button>
+    <button class="tab" data-tab="polysemy">Polysemes (same pinyin) <span id="tS">0</span></button>
+    <button class="tab" data-tab="soft">Same word, different gloss <span id="tF">0</span></button>
+    <button class="tab" data-tab="level">Level conflict <span id="tL">0</span></button>
+  </div>
+  <div id="tab-dupe"></div>
+  <div id="tab-poly" hidden></div>
+  <div id="tab-polysemy" hidden></div>
+  <div id="tab-soft" hidden></div>
+  <div id="tab-level" hidden></div>
+  <div class="btns">
+    <button class="btn btn-buy" id="exportBtn">Export cleaned CSV</button>
+    <span class="hint">Removed rows = exact duplicates + secondary glosses only. Polyphone/polyseme rows are always kept.</span>
+  </div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Which version is my deck? <span class="badge">light self-check</span></h2>
+  <p class="muted">A quick sanity check on the 2.0 / 2021 / 2025 confusion. For a full per-word migration, see WordSwing or Serrano's hsk30 — we don't claim to beat them, this is just "is my list probably the current exam one?".</p>
+  <div class="row"><label>How many words does your HSK&nbsp;1 list have?</label>
+    <input type="number" id="hsk1n" min="1" style="width:120px;padding:8px;border-radius:8px;border:1px solid var(--line);background:#ffffff;color:var(--fg)"></div>
+  <div class="row"><label>Are these 2025 additions present in yours?</label>
+    <label class="hint"><input type="checkbox" class="anc" value="打车"> 打车</label>
+    <label class="hint"><input type="checkbox" class="anc" value="外卖"> 外卖</label>
+    <label class="hint"><input type="checkbox" class="anc" value="扫码"> 扫码</label></div>
+  <div class="row"><label>手机 is at which level in your deck?</label>
+    <select id="sj"><option value="">—</option><option>HSK1</option><option>HSK2</option><option>HSK3</option></select></div>
+  <div class="btns"><button class="btn btn-free" id="vgo">Check my version</button></div>
+  <div class="verdict" id="verdict" hidden></div>
+  <div id="moved" class="hint" style="margin-top:10px"></div>
+</div>
+
+<div class="note">Not an official HSK site. Polyphone/polyseme confirmation compares against the 2025 exam syllabus reading list loaded from <code>assets/deck-ref.js</code>; if that file didn't load, results still work but without the "confirmed" tag. See <a href="trust.html">Verification &amp; methodology</a>.</div>
+
+<footer>hsklist.com · HSK 3.0 word lists and downloadable data.<br>
+<span class="muted">Vocabulary aligned to the November 2025 HSK exam syllabus. English glosses from CC-CEDICT (CC BY-SA 4.0); examples from Tatoeba (CC BY 2.0). Not an official HSK site.</span><br>
+<a href="index.html">All lists</a> · <a href="trust.html">Verification &amp; methodology</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></footer>
+</main>
+
+<script>
+/* ===== core (identical to build-validated dedupe-core) ===== */
+function _norm(s){ return (s==null?'':String(s)).trim().toLowerCase().replace(/\s+/g,''); }
+function _distinct(arr){ const set=new Set(arr.map(_norm)); return [...set]; }
+function dedupeAnalyze(rows, official){
+  official = official || {};
+  const byWord = new Map();
+  rows.forEach((r,i)=>{ const w=_norm(r.word); if(!byWord.has(w)) byWord.set(w,[]); byWord.get(w).push({...r,_i:i}); });
+  const perRow = new Map();
+  const sum = {total:rows.length, uniqueWords:0, dupRows:0, polyphonic:0, polysemic:0, soft:0, levelConflict:0, cleanUnique:0, unverifiedPoly:0};
+  let pg=0,sg=0,fg=0,lg=0;
+  const groups=[];
+  byWord.forEach((g,w)=>{
+    sum.uniqueWords++;
+    const sigMap=new Map();
+    g.forEach(r=>{ const sig=[_norm(r.word),_norm(r.pinyin),_norm(r.pos),_norm(r.meaning),_norm(r.level)].join('\u0001'); if(!sigMap.has(sig))sigMap.set(sig,[]); sigMap.get(sig).push(r._i); });
+    const kept=[];
+    sigMap.forEach((idxs)=>{ idxs.sort((a,b)=>a-b); perRow.set(idxs[0],{action:'keep',reason:''}); idxs.slice(1).forEach(i=>{ perRow.set(i,{action:'remove',reason:'exact duplicate'}); sum.dupRows++; }); kept.push(idxs[0]); });
+    const uniq = kept.map(i=>g.find(x=>x._i===i));
+    if(uniq.length===1){ sum.cleanUnique++; return; }
+    const pinyins=_distinct(uniq.map(r=>r.pinyin)).filter(x=>x!=='');
+    const poss=_distinct(uniq.map(r=>r.pos)).filter(x=>x!=='');
+    const meanings=_distinct(uniq.map(r=>r.meaning)).filter(x=>x!=='');
+    const levels=_distinct(uniq.map(r=>r.level)).filter(x=>x!=='');
+    let bucket=null;
+    if(pinyins.length>1){
+      bucket='poly'; pg++; sum.polyphonic++;
+      const off=official[uniq[0].word];
+      const allKnown=Array.isArray(off)&&pinyins.every(p=>off.some(o=>_norm(o)===_norm(p)));
+      if(off&&!allKnown){ sum.unverifiedPoly++; }
+      uniq.forEach(r=>perRow.set(r._i,{action:'keep',reason:(allKnown?'confirmed ':'')+'polyphone ('+pinyins.join(' / ')+')'+(off&&!allKnown?' — some readings not in official 2025 list':'')+' — keep both'}));
+    } else if(poss.length>1){
+      bucket='polysemy'; sg++; sum.polysemic++;
+      uniq.forEach(r=>perRow.set(r._i,{action:'keep',reason:'polyseme (same pinyin, POS: '+poss.join(' / ')+') — keep or merge'}));
+    } else if(meanings.length>1){
+      bucket='soft'; fg++; sum.soft++;
+      uniq.forEach((r,k)=>perRow.set(r._i,{action:k===0?'keep':'merge',reason:k===0?'keep one gloss':'same word+pinyin+POS, different gloss — merge to one card'}));
+    } else if(levels.length>1){
+      bucket='level'; lg++; sum.levelConflict++;
+      uniq.forEach(r=>perRow.set(r._i,{action:'keep',reason:'level conflict ('+levels.join(' / ')+') — verify against official'}));
+    } else { uniq.forEach(r=>perRow.set(r._i,{action:'keep',reason:'kept'})); }
+    groups.push({word:uniq[0].word, bucket, rows:uniq.map(r=>({...r,_a:perRow.get(r._i).action,_r:perRow.get(r._i).reason}))});
+  });
+  sum.groups={polyphonic:pg,polysemic:sg,soft:fg,levelConflict:lg};
+  let merge=0; perRow.forEach(v=>{ if(v.action==='merge') merge++; });
+  sum.merge=merge; sum.keptRows=rows.length-sum.dupRows; sum.exported=rows.length-sum.dupRows-merge;
+  return {sum,perRow,groups,rows};
+}
+
+/* ===== UI ===== */
+const $=id=>document.getElementById(id);
+const SAMPLE="word,pinyin,level,pos,meaning\n爱,ài,HSK1,v,to love; to be fond of; to like\n爱,ài,HSK1,v,to love; to be fond of; to like\n爱,ài,HSK1,v,to love; to be fond of; to like\n得,dé,HSK3,v,to obtain; to get; to gain\n得,děi,HSK3,v,aux,to have to; must\n中,zhōng,HSK3,n,middle; centre; China\n中,zhòng,HSK6,v,adj,to hit the target; to sustain a loss\n卷,juǎn,HSK6,v,n,to roll up; roll\n卷,juàn,HSK6,n,q,a book; scroll; exam paper\n别,bié,HSK1,v,n,other; another; to turn away\n别,bié,HSK1,v,n,other; another; to turn away\n里,lǐ,HSK2,n,q,inside; interior\n里,lǐ,HSK2,n,q,a Chinese unit of length (~1/3 km)\n老师,lǎoshī,HSK1,n,teacher\n";
+$('loadSample').onclick=()=>{ $('input').value=SAMPLE; $('status').textContent='sample loaded'; };
+function detectDelim(line){ const c={',':(line.match(/,/g)||[]).length,'\t':(line.match(/\t/g)||[]).length,';':(line.match(/;/g)||[]).length}; let best=',',n=-1; for(const k in c) if(c[k]>n){n=c[k];best=k;} return best; }
+function splitLine(line,delim){ const out=[]; let cur='',q=false; for(let i=0;i<line.length;i++){ const ch=line[i]; if(q){ if(ch==='"'){ if(line[i+1]==='"'){cur+='"';i++;} else q=false; } else cur+=ch; } else { if(ch==='"')q=true; else if(ch===delim){out.push(cur);cur='';} else cur+=ch; } } out.push(cur); return out.map(s=>s.trim()); }
+function parse(rows){
+  const raw=$('input').value.replace(/\r/g,'').split('\n').filter(l=>l.trim()!=='');
+  if(!raw.length){ return {cols:null,data:[]}; }
+  const delim = $('autod').checked ? detectDelim(raw[0]) : ',';
+  const first = splitLine(raw[0],delim);
+  const headRe = {word:/^(word|simplified|hanzi|字|词|繁体?)$/i,pinyin:/^(pinyin|pin_yin|拼音)$/i,level:/^(level|hsk|级别|等级)$/i,pos:/^(pos|part of speech|词性)$/i,meaning:/^(meaning|english|definition|gloss|释义|英文|意思)$/i,traditional:/^(traditional|繁体|正体)$/i};
+  let isHeader=first.some(h=>Object.values(headRe).some(re=>re.test(h)));
+  let cols;
+  if(isHeader){ cols={word:-1,pinyin:-1,level:-1,pos:-1,meaning:-1,traditional:-1};
+    first.forEach((h,i)=>{ for(const k in headRe) if(cols[k]===-1 && headRe[k].test(h)) cols[k]=i; });
+    if(cols.word===-1) cols.word=0;
+    if(cols.meaning===-1){ const cand=first.findIndex(h=>/mean|def|eng|释|意/i.test(h)); cols.meaning=cand>=0?cand:(first.length-1); }
+  } else { cols={word:0,pinyin:1,level:-1,pos:-1,meaning:2,traditional:-1};
+    if(delim===',') cols.meaning = first.length>=3? first.length-1 : 2;
+  }
+  const body = isHeader? raw.slice(1):raw;
+  const data = body.map(l=>{ const c=splitLine(l,delim); const g=i=> i>=0&&i<c.length? c[i]:'';
+    return {word:g(cols.word),pinyin:g(cols.pinyin),level:g(cols.level),pos:g(cols.pos),meaning:g(cols.meaning),traditional:g(cols.traditional)}; });
+  return {cols,data};
+}
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+let LAST=null;
+$('go').onclick=()=>{
+  const {data}=parse(); if(!data.length){ $('status').textContent='no rows parsed'; return; }
+  const official=(typeof window!=='undefined'&&window.HSK_AMBIG)?window.HSK_AMBIG:{};
+  const res=dedupeAnalyze(data, official); LAST=res;
+  $('status').textContent=res.sum.total+' rows · '+(window.HSK_AMBIG?'official readings loaded':'offline (no official check)');
+  const s=res.sum;
+  $('chips').innerHTML=
+    '<div class="chip"><b>'+s.total+'</b><span>rows pasted</span></div>'+
+    '<div class="chip"><b>'+s.uniqueWords+'</b><span>unique words</span></div>'+
+    '<div class="chip"><b class="badge-remove">'+s.dupRows+'</b><span>true duplicates</span></div>'+
+    '<div class="chip"><b class="badge-keep">'+s.polyphonic+'</b><span>Polyphones (keep)</span></div>'+
+    '<div class="chip"><b class="badge-keep">'+s.polysemic+'</b><span>Polysemes (keep)</span></div>'+
+    '<div class="chip"><b class="badge-merge">'+s.soft+'</b><span>diff-gloss (merge)</span></div>'+
+    '<div class="chip"><b class="badge-merge">'+s.levelConflict+'</b><span>level conflicts</span></div>';
+  $('ambigNote').textContent = s.unverifiedPoly>0 ? (s.unverifiedPoly+' polyphone group(s) have a reading NOT in the official 2025 list — double-check those spellings.'):'';
+  // tabs
+  const g=res.groups;
+  const by=b=>g.filter(x=>x.bucket===b);
+  $('tD').textContent=countBy(res,'remove'); $('tP').textContent=by('poly').length; $('tS').textContent=by('polysemy').length; $('tF').textContent=by('soft').length; $('tL').textContent=by('level').length;
+  $('tab-dupe').innerHTML= dupesTable(res);
+  $('tab-poly').innerHTML= groupsTable(by('poly'));
+  $('tab-polysemy').innerHTML= groupsTable(by('polysemy'));
+  $('tab-soft').innerHTML= groupsTable(by('soft'));
+  $('tab-level').innerHTML= groupsTable(by('level'));
+  $('summary').hidden=false; $('result').hidden=false;
+  document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{ document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on')); t.classList.add('on'); ['dupe','poly','polysemy','soft','level'].forEach(k=>$('tab-'+k).hidden=(k!==t.dataset.tab)); });
+};
+function countBy(res,action){ let n=0; res.perRow.forEach(v=>{ if(v.action===action) n++; }); return n; }
+function dupesTable(res){ const rows=[]; res.rows.forEach((r,i)=>{ const a=res.perRow.get(i); if(a&&a.action==='remove') rows.push('<tr><td class="syl">'+esc(r.word)+'</td><td>'+esc(r.pinyin)+'</td><td>'+esc(r.level)+'</td><td>'+esc(r.meaning)+'</td></tr>'); });
+  return rows.length? '<p class="hint">These rows are exact duplicates of an earlier row and will be dropped on export.</p><div class="scroll"><table class="mini"><thead><tr><th>Word</th><th>Pinyin</th><th>Level</th><th>Meaning</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div>':'<p class="hint">No exact duplicates found.</p>'; }
+function groupsTable(list){ if(!list.length) return '<p class="hint">None found.</p>';
+  let h='<div class="scroll"><table class="mini"><thead><tr><th>Word</th><th>Variants in your data</th><th>Verdict</th></tr></thead><tbody>';
+  list.forEach(gr=>{ const v=gr.rows.map(r=>esc(r.pinyin)+(r.level?' <span class="badge">'+esc(r.level)+'</span>':'')+(r.pos?' <span class="badge">'+esc(r.pos)+'</span>':'')+' · '+esc(r.meaning)).join('<br>');
+    h+='<tr><td class="syl">'+esc(gr.word)+'</td><td>'+v+'</td><td>'+esc(gr.rows[0]._r)+'</td></tr>'; });
+  return h+'</tbody></table></div>'; }
+$('exportBtn').onclick=()=>{ if(!LAST){return;} const keep=LAST.rows.filter((r,i)=>{ const a=LAST.perRow.get(i); return a&&a.action==='keep'; });
+  const header='word,pinyin,level,pos,meaning'; const lines=[header]; keep.forEach(r=>lines.push([r.word,r.pinyin,r.level,r.pos,r.meaning].map(x=>'"'+String(x||'').replace(/"/g,'""')+'"').join(',')));
+  const blob=new Blob(['\uFEFF'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}); const url=URL.createObjectURL(blob); const a=document.createElement('a');
+  a.href=url; a.download='hsklist-deduped.csv'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),1500);
+  $('status').textContent='exported '+keep.length+' rows (dropped '+(LAST.sum.dupRows+LAST.sum.merge)+')'; };
+
+/* version light-check */
+$('vgo').onclick=()=>{
+  const n=parseInt($('hsk1n').value||'0',10); const anc=[...document.querySelectorAll('.anc:checked')].map(x=>x.value);
+  const sj=$('sj').value; let out=[];
+  const off=window.HSK_LEVEL_COUNTS||{};
+  if(!n){ out.push('Enter your HSK 1 word count for a version read.'); }
+  else{
+    if(n<=200) out.push('• HSK 1 ≈ '+n+' → looks like the old <b>HSK 2.0</b> (150). Not the 2025 exam.');
+    else if(n>=280&&n<=320) out.push('• HSK 1 ≈ '+n+' → matches the <b>2025 exam syllabus</b> (300). ✔');
+    else if(n>=450&&n<=560) out.push('• HSK 1 ≈ '+n+' → matches the <b>2021 standard</b> (≈500). That is the teaching framework, NOT the 2025 exam (which cut it back to 300).');
+    else out.push('• HSK 1 = '+n+' doesn\'t match any of the three known counts (150 / 300 / 500).');
+    const missing=['打车','外卖','扫码'].filter(w=>!anc.includes(w));
+    if(missing.length) out.push('• Your list is missing 2025 syllabus additions: '+missing.join('、')+' → likely <b>not</b> the 2025 exam list.');
+    if(sj && sj!=='HSK1') out.push('• 手机 tagged '+sj+' — in the 2025 exam syllabus it is HSK 1.');
+    if(!sj) out.push('• (2025) 手机 = HSK 1 · 打车 = HSK 2 · 外卖/高铁 = HSK 3 · 扫码/网购 = HSK 4 — spot-check a few more.');
+  }
+  const v=$('verdict'); v.hidden=false; v.innerHTML='<b>Quick read:</b><br>'+out.join('<br>');
+  const mv=window.HSK_MOVED||{}; let mh='';
+  for(const w in mv){ const a21=mv[w]['2021'], a25=mv[w]['2025']; if(a21 && a21!==a25) mh+='<li>'+esc(w)+': '+a21+' → <b>2025: '+a25+'</b></li>'; else if(a21==null) mh+='<li>'+esc(w)+': not in 2021 → <b>2025: '+a25+'</b> (new)</li>'; }
+  if(mh) $('moved').innerHTML='Some words that <b>moved between the 2021 standard and the 2025 exam syllabus</b> (illustrative — for the full set use WordSwing / hsk30 above):<ul>'+mh+'</ul>';
+};
+</script>
+</body>
+</html>
