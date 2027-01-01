@@ -1,5 +1,8 @@
 # HSK 3.0 Word Lists (open dataset)
 
+[![official build](badges/official-build.svg)](#provenance-and-verification)
+[![licensing](badges/source-available.svg)](#license)
+
 Machine-readable word lists for the **November 2025 HSK 3.0 exam syllabus** — the current official
 Chinese proficiency standard published by the Center for Language Education and Cooperation (CLEC)
 and China Tests International (see [chinesetest.cn](https://www.chinesetest.cn)).
