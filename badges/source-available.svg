@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="20" role="img" aria-label="licensing: source-available · attribution">
+<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+<clipPath id="r"><rect width="178" height="20" rx="3" fill="#fff"/></clipPath>
+<g clip-path="url(#r)"><rect width="74" height="20" fill="#555"/><rect x="74" width="104" height="20" fill="#2b5f8a"/><rect width="178" height="20" fill="url(#s)"/></g>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,sans-serif" font-size="10">
+<text x="38" y="14" fill="#010101" fill-opacity=".3">licensing</text><text x="38" y="13">licensing</text>
+<text x="125" y="14" fill="#010101" fill-opacity=".3">source-available · attribution</text><text x="125" y="13">source-available · attribution</text>
+</g></svg>
